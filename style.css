@@ -81,7 +81,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke
 h1,h2,h3,h4,p{margin:0}
 
 /* HEADER */
-header{
+#site-header{
   height:var(--bar);
   padding:0 4vw;
   display:flex;align-items:center;justify-content:space-between;gap:16px;
@@ -101,16 +101,16 @@ header{
 .brand b{color:var(--purple-light)}
 .brand:hover{color:var(--purple-light)}
 
-nav{
+#navigation{
   display:flex;align-items:center;gap:clamp(14px, 1.8vw, 28px);
 }
-nav a{
+#navigation a{
   font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;
   color:var(--sub);padding:10px 0;position:relative;white-space:nowrap;
 }
-nav a:hover{color:var(--text)}
-nav a.active{color:var(--text)}
-nav a.active::after{
+#navigation a:hover{color:var(--text)}
+#navigation a.active{color:var(--text)}
+#navigation a.active::after{
   content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;
   background:var(--purple-light);border-radius:2px;
 }
@@ -733,24 +733,24 @@ dialog .close:hover{border-color:var(--purple-light);color:var(--purple-light)}
 
 /* RESPONSIVE */
 @media(max-width:1100px){
-  nav{gap:14px}
+  #navigation{gap:14px}
   .art{width:56vw;left:76%}
 }
 @media(max-width:960px){
   :root{--pad:5.5vw;--bar:68px}
   #menu{display:inline-grid}
-  nav{
+  #navigation{
     display:none;position:fixed;top:var(--bar);left:0;right:0;
     flex-direction:column;align-items:stretch;gap:2px;
     padding:16px var(--pad) 24px;
     background:var(--bg);border-bottom:1px solid var(--line);
     box-shadow:0 20px 40px rgba(0,0,0,.35);
   }
-  nav.open{display:flex}
-  nav a{font-size:13px;padding:12px 0;border-bottom:1px solid var(--line)}
-  nav a:last-child{border-bottom:0}
-  nav a.active::after{display:none}
-  nav a.active{color:var(--purple-light)}
+  #navigation.open{display:flex}
+  #navigation a{font-size:13px;padding:12px 0;border-bottom:1px solid var(--line)}
+  #navigation a:last-child{border-bottom:0}
+  #navigation a.active::after{display:none}
+  #navigation a.active{color:var(--purple-light)}
   .split{grid-template-columns:1fr;gap:28px}
   .projects-grid{grid-template-columns:1fr}
   .job-points{grid-template-columns:1fr}

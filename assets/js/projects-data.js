@@ -1,0 +1,622 @@
+'use strict';
+
+// Single source of truth for all 11 portfolio projects (6 Featured + 5 Additional).
+// Zero invented durations, metrics, testimonials, or unconfirmed achievements.
+window.PORTFOLIO_PROJECTS = {
+  categories: [
+    { id: 'all', en: 'All Projects', fr: 'Tous les projets' },
+    { id: 'web', en: 'Web Applications', fr: 'Applications Web' },
+    { id: 'ecommerce', en: 'E-commerce', fr: 'E-commerce' },
+    { id: 'erp', en: 'ERP & Business Solutions', fr: 'ERP & Solutions Métier' },
+    { id: 'corporate', en: 'Corporate Websites', fr: 'Sites Corporate' },
+    { id: 'education', en: 'Educational Platforms', fr: 'Plateformes Éducatives' },
+    { id: 'desktop', en: 'Desktop Applications', fr: 'Applications Desktop' }
+  ],
+
+  items: [
+    // =========================================================================
+    // 01 — VOGTIS
+    // =========================================================================
+    {
+      slug: 'vogtis',
+      num: '01',
+      featured: true,
+      title: 'VOGTIS',
+      categories: ['corporate', 'web'],
+      categoryLabel: { en: 'Corporate Website', fr: 'Site Corporate' },
+      role: { en: 'Full-Stack Developer & UI Designer', fr: 'Développeur Full-Stack & Designer UI' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Corporate Showcase', fr: 'Site Vitrine Corporate' },
+      shortDesc: {
+        en: 'Corporate IT solutions website presenting enterprise software, ERP integration, migrations, and a structured path from service discovery to client inquiry.',
+        fr: 'Site vitrine IT présentant les solutions logicielles, l’intégration ERP et les migrations, structuré pour guider les visiteurs vers la prise de contact.'
+      },
+      overview: {
+        en: 'VOGTIS was built around a clear commercial question: how can a visiting decision-maker quickly identify which IT service matches their operational needs? The website pairs a clean dark-blue corporate identity with structured service breakdowns, clear navigation, and fast static delivery on Hostinger.',
+        fr: 'VOGTIS a été conçu autour d’une question claire : comment permettre à un décideur d’identifier rapidement le service IT adapté à son besoin ? Le site associe une identité corporate bleu nuit, une présentation structurée des offres et un déploiement statique rapide sur Hostinger.'
+      },
+      requirements: [
+        { en: 'Present corporate IT services clearly without overwhelming non-technical visitors', fr: 'Présenter clairement les services IT sans surcharger les visiteurs non techniques' },
+        { en: 'Maintain a modern, responsive corporate visual identity across desktop and mobile', fr: 'Assurer une identité visuelle corporate moderne et responsive sur ordinateur et mobile' },
+        { en: 'Provide direct navigation between solutions, service capabilities, and project inquiries', fr: 'Offrir une navigation directe entre solutions, services et prise de contact' },
+        { en: 'Deliver fast loading times with a lightweight architecture requiring no client account', fr: 'Garantir un chargement rapide grâce à une architecture légère sans création de compte' }
+      ],
+      functionalities: [
+        { en: 'Structured multi-section corporate navigation (Home, About, Solutions, Services, Contact)', fr: 'Navigation corporate structurée (Accueil, À propos, Solutions, Services, Contact)' },
+        { en: 'Interactive solution categories and service capability breakdowns', fr: 'Présentation interactive des solutions et fiches détaillées des services' },
+        { en: 'Guided project brief / inquiry pathway to capture structured client requirements', fr: 'Parcours guidé de cadrage projet facilitant la formulation du besoin client' },
+        { en: 'Bilingual English / French presentation and responsive mobile navigation', fr: 'Présentation bilingue Français / Anglais et menu mobile responsive' }
+      ],
+      responsibilities: [
+        { en: 'Designed the corporate visual system, typography hierarchy, and responsive layouts', fr: 'Conception de l’identité visuelle corporate, de la hiérarchie typographique et du responsive' },
+        { en: 'Built the frontend architecture in semantic HTML5, CSS3, and modular JavaScript', fr: 'Développement frontend en HTML5 sémantique, CSS3 et JavaScript modulaire' },
+        { en: 'Configured production hosting, optimization, and deployment on Hostinger', fr: 'Configuration de l’hébergement, optimisation et mise en ligne sur Hostinger' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Structuring broad B2B IT services into an intuitive visitor journey', fr: 'Structurer une offre B2B variée dans un parcours visiteur intuitif' },
+          solution: { en: 'Grouped offerings by operational priority (business software, e-commerce, migration & training) so visitors reach relevant details in two clicks.', fr: 'Regroupement des offres par priorité métier (logiciels, e-commerce, migration & formation) permettant d’accéder aux détails en deux clics.' }
+        },
+        {
+          challenge: { en: 'Keeping visual polish high while staying fast on mobile networks', fr: 'Concilier qualité visuelle corporate et rapidité sur mobile' },
+          solution: { en: 'Used lightweight CSS systems, inline SVG diagrams, and static asset optimization without heavy frontend frameworks.', fr: 'Utilisation de CSS léger, schémas SVG vectoriels et optimisation statique sans dépendances lourdes.' }
+        }
+      ],
+      technologies: ['HTML5', 'CSS3', 'JavaScript', 'UI/UX Design', 'Responsive Web', 'Hostinger'],
+      cover: lang => `assets/projects/vogtis-${lang}.png`,
+      screenshots: lang => [
+        { src: `assets/projects/vogtis-${lang}.png`, caption: { en: 'Corporate Homepage & Visual Identity', fr: 'Page d’accueil Corporate & Identité visuelle' }, kind: 'ui' },
+        { src: 'assets/projects/vogtis-services.png', caption: { en: 'IT Solutions & Service Offerings Presentation', fr: 'Présentation des solutions et services IT' }, kind: 'ui' },
+        { src: 'assets/projects/vogtis-quote.png', caption: { en: 'Structured Project Brief & Scope Summary View', fr: 'Vue de cadrage projet et synthèse de demande' }, kind: 'ui' },
+        { src: 'assets/projects/vogtis-mobile.png', caption: { en: 'Responsive Mobile Interface (390px)', fr: 'Interface mobile responsive (390px)' }, kind: 'mobile' }
+      ]
+    },
+
+    // =========================================================================
+    // 02 — VETO-GC
+    // =========================================================================
+    {
+      slug: 'veto-gc',
+      num: '02',
+      featured: true,
+      title: 'VETO-GC',
+      categories: ['erp', 'web'],
+      categoryLabel: { en: 'ERP & Business Applications', fr: 'ERP & Applications Métier' },
+      role: { en: 'Full-Stack Software Developer', fr: 'Développeur Logiciel Full-Stack' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Production Case Study', fr: 'Étude de Cas Production' },
+      shortDesc: {
+        en: 'Multi-company ERP, invoicing, and equipment rental PWA featuring manager quote approvals, isolated numbering, daily rental pricing, credit-note traceability, and PDF/Excel reporting.',
+        fr: 'Application web (PWA) ERP de facturation multi-sociétés et location d’équipements avec validation des devis, traçabilité des avoirs, tarification journalière et exports PDF/Excel.'
+      },
+      overview: {
+        en: 'VETO-GC is a custom business management and invoicing Progressive Web App developed and deployed for two operating companies. It unifies commercial quotations, manager approval workflows, invoices, delivery notes, credit notes, customer records, and equipment rental billing with daily pricing under strict role-based permissions.',
+        fr: 'VETO-GC est une Progressive Web App (PWA) de gestion commerciale et de facturation développée et déployée pour deux sociétés. Elle centralise devis, circuits de validation, factures, bons de livraison, avoirs, gestion clients et location d’équipements à tarif journalier avec contrôle strict des droits.'
+      },
+      requirements: [
+        { en: 'Manage two distinct companies inside one platform with completely isolated document numbering', fr: 'Gérer deux sociétés distinctes avec des séquences de numérotation totalement isolées' },
+        { en: 'Enforce managerial approval on quotations before staff can convert them into legal invoices', fr: 'Imposer une validation responsable sur les devis avant toute conversion en facture' },
+        { en: 'Trace every credit note back to its original invoice for reliable accounting follow-up', fr: 'Relier chaque avoir à sa facture d’origine pour un suivi comptable fiable' },
+        { en: 'Support equipment rental contracts calculated on daily rental pricing alongside standard sales', fr: 'Gérer la location d’équipements avec tarification journalière en parallèle des ventes classiques' }
+      ],
+      functionalities: [
+        { en: 'Multi-company management with independent commercial numbering sequences', fr: 'Gestion multi-sociétés avec séquences de numérotation indépendantes' },
+        { en: 'Quotation management with manager approval workflow prior to invoice conversion', fr: 'Gestion des devis avec circuit de validation manager avant facturation' },
+        { en: 'Invoice management, delivery notes (BL), and traceable credit notes linked to parent invoices', fr: 'Facturation, bons de livraison (BL) et avoirs rattachés à leur facture d’origine' },
+        { en: 'Equipment rental management with automated daily rental pricing calculation', fr: 'Gestion de location d’équipements avec calcul automatique de la tarification journalière' },
+        { en: 'Customer management, financial reporting, and one-click PDF & Excel exports', fr: 'Gestion clients, rapports financiers et exports PDF et Excel' },
+        { en: 'Role-based access permissions and installable Progressive Web App (PWA) capabilities', fr: 'Permissions par rôle utilisateur et fonctionnalités Progressive Web App (PWA)' }
+      ],
+      responsibilities: [
+        { en: 'Designed the relational MySQL schema for multi-entity isolation and document traceability', fr: 'Conception du schéma relationnel MySQL pour l’isolation multi-sociétés et la traçabilité' },
+        { en: 'Implemented backend commercial workflows, approval states, and rental calculations in PHP', fr: 'Développement des flux métier, validations et calculs de location en PHP' },
+        { en: 'Built PDF/Excel document exports, role permissions, and PWA deployment for daily staff use', fr: 'Création des exports PDF/Excel, gestion des rôles et déploiement PWA en production' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Preventing cross-company numbering collisions and unauthorized quote conversions', fr: 'Éviter les conflits de numérotation inter-sociétés et les facturations non validées' },
+          solution: { en: 'Scoped sequence counters per company entity in MySQL and implemented server-side approval status checks tied to user roles.', fr: 'Isolation des compteurs de séquence par société en base MySQL et verrouillage côté serveur de la conversion devis → facture selon le rôle.' }
+        },
+        {
+          challenge: { en: 'Keeping credit notes auditable when invoice adjustments occur', fr: 'Assurer la traçabilité comptable des avoirs lors des régularisations' },
+          solution: { en: 'Established mandatory foreign-key references from every credit note to its parent invoice so staff inspect full correction history immediately.', fr: 'Liaison relationnelle obligatoire entre chaque avoir et sa facture d’origine permettant de consulter immédiatement l’historique complet.' }
+        }
+      ],
+      technologies: ['PHP', 'MySQL', 'PWA', 'JavaScript', 'HTML5', 'CSS3', 'PDF Export', 'Excel Export'],
+      cover: () => 'assets/projects/veto-gc-dashboard.png',
+      screenshots: () => [
+        { src: 'assets/projects/veto-gc-dashboard.png', caption: { en: 'Multi-Company Commercial Dashboard & Document Chain (Illustrative Concept Mockup)', fr: 'Tableau de bord multi-sociétés & chaîne documentaire (Maquette illustrative)' }, kind: 'mockup' },
+        { src: 'assets/projects/veto-gc-workflow.png', caption: { en: 'Approval Workflow & Daily Equipment Rental Pricing (Illustrative Concept Mockup)', fr: 'Circuit de validation & tarification journalière de location (Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    },
+
+    // =========================================================================
+    // 03 — AWANI RACHID
+    // =========================================================================
+    {
+      slug: 'awani-rachid',
+      num: '03',
+      featured: true,
+      title: 'Awani Rachid',
+      categories: ['ecommerce', 'web'],
+      categoryLabel: { en: 'Intelligent E-commerce Platform', fr: 'Plateforme E-commerce Intelligente' },
+      role: { en: 'Full-Stack Developer', fr: 'Développeur Full-Stack' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Full-Stack E-commerce', fr: 'E-commerce Full-Stack' },
+      shortDesc: {
+        en: 'Kitchen and household appliance e-commerce platform built with ASP.NET Core, C#, PostgreSQL, and JavaScript, featuring intelligent search, an AI shopping assistant, and a back-office admin dashboard.',
+        fr: 'Plateforme e-commerce d’électroménager développée avec ASP.NET Core, C#, PostgreSQL et JavaScript, dotée d’une recherche intelligente, d’un assistant d’achat IA et d’un tableau de bord admin.'
+      },
+      overview: {
+        en: 'Awani Rachid is an online store dedicated to kitchen and household appliances. Beyond a clean storefront catalog and shopping cart, the platform combines intelligent product search with an AI chat assistant that helps customers narrow down appliances by budget or usage, backed by an administration dashboard integrated with PostgreSQL.',
+        fr: 'Awani Rachid est une boutique en ligne spécialisée dans l’électroménager et les équipements de cuisine. En complément du catalogue et du panier, la plateforme associe une recherche intelligente à un assistant conversationnel IA guidant les clients selon leur budget ou usage, le tout piloté par un tableau de bord relié à PostgreSQL.'
+      },
+      requirements: [
+        { en: 'Help shoppers find appliances quickly using natural queries, budget criteria, and categories', fr: 'Aider les visiteurs à trouver un appareil rapidement via des requêtes naturelles, un budget ou une catégorie' },
+        { en: 'Provide a responsive product catalog with clear specifications, pricing, and shopping cart', fr: 'Offrir un catalogue responsive avec fiches techniques claires, tarifs et panier fluide' },
+        { en: 'Equip store administrators with a dedicated dashboard for managing products and categories', fr: 'Fournir à l’équipe un tableau de bord dédié à la gestion des produits et des catégories' },
+        { en: 'Ensure reliable relational data persistence with PostgreSQL and clean ASP.NET Core architecture', fr: 'Garantir une persistance relationnelle fiable avec PostgreSQL et une architecture ASP.NET Core propre' }
+      ],
+      functionalities: [
+        { en: 'Structured online product catalog with category filtering, price filtering, and sorting', fr: 'Catalogue en ligne structuré avec filtres par catégorie, prix et tri' },
+        { en: 'Advanced product search with real-time matching and suggestions', fr: 'Recherche produit avancée avec suggestions instantanées' },
+        { en: 'AI shopping assistant guiding customers toward relevant appliances', fr: 'Assistant d’achat IA recommandant les appareils adaptés au besoin' },
+        { en: 'Full shopping cart workflow with quantity management and order totals', fr: 'Parcours panier complet avec gestion des quantités et calcul des totaux' },
+        { en: 'Administration dashboard for product CRUD, category management, and database integration', fr: 'Tableau de bord d’administration pour la gestion des produits, catégories et données' }
+      ],
+      responsibilities: [
+        { en: 'Built the backend application and REST endpoints using ASP.NET Core and C#', fr: 'Développement backend et endpoints avec ASP.NET Core et C#' },
+        { en: 'Designed and integrated the PostgreSQL database schema for products, categories, and orders', fr: 'Conception et intégration de la base de données PostgreSQL (produits, catégories, commandes)' },
+        { en: 'Implemented the storefront JavaScript interactions, intelligent search, AI assistant UX, and admin dashboard', fr: 'Réalisation des interactions JavaScript, recherche intelligente, UX assistant IA et panneau admin' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Bridging natural customer questions (“espresso under budget”, “smoothie blender”) with structured catalog records', fr: 'Relier des demandes naturelles (« cafetière selon budget », « blender smoothies ») aux fiches structurées' },
+          solution: { en: 'Combined structured category/price queries with attribute-aware filtering and conversational product recommendations linking directly to item details.', fr: 'Combinaison de requêtes structurées (catégories, prix, attributs) avec des recommandations conversationnelles reliées aux fiches produits.' }
+        },
+        {
+          challenge: { en: 'Keeping storefront catalog listings synchronized with frequent admin updates', fr: 'Maintenir le catalogue boutique synchronisé avec les mises à jour de l’équipe' },
+          solution: { en: 'Unified product and category management directly against the PostgreSQL data layer so admin changes appear immediately in storefront views.', fr: 'Gestion unifiée des produits et catégories directement sur la couche PostgreSQL pour une mise à jour immédiate.' }
+        }
+      ],
+      technologies: ['ASP.NET Core', 'C#', 'PostgreSQL', 'JavaScript', 'HTML5', 'CSS3', 'AI Assistant'],
+      cover: lang => `assets/projects/awani-rachid-${lang}.png`,
+      screenshots: lang => [
+        { src: `assets/projects/awani-rachid-${lang}.png`, caption: { en: 'Storefront Homepage & Kitchen Lifestyle Presentation', fr: 'Page d’accueil de la boutique & mise en avant produits' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-catalog.png', caption: { en: 'Product Catalog, Category Filters & Price Range Controls', fr: 'Catalogue produits, filtres par catégorie et budget' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-assistant.png', caption: { en: 'Intelligent Shopping Assistant Recommendations View', fr: 'Interface de l’assistant d’achat intelligent' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-admin.png', caption: { en: 'Administration Dashboard — Analytics, Products & Categories', fr: 'Tableau de bord d’administration — Analytique, Produits & Catégories' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-mobile.png', caption: { en: 'Mobile Storefront Interface (390px)', fr: 'Interface mobile de la boutique (390px)' }, kind: 'mobile' }
+      ]
+    },
+
+    // =========================================================================
+    // 04 — AWANI WLAD LHAJ
+    // =========================================================================
+    {
+      slug: 'awani-wlad-lhaj',
+      num: '04',
+      featured: true,
+      title: 'Awani Wlad Lhaj',
+      categories: ['ecommerce', 'web'],
+      categoryLabel: { en: 'E-commerce Platform', fr: 'Plateforme E-commerce' },
+      role: { en: 'Full-Stack Developer & UX Designer', fr: 'Développeur Full-Stack & Designer UX' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'E-commerce · WhatsApp UX', fr: 'E-commerce · Commande WhatsApp' },
+      shortDesc: {
+        en: 'Moroccan cookware e-commerce platform designed around zero-account guest checkout, product variations, timed flash sales with auto-expiration, and itemized PDF orders for WhatsApp.',
+        fr: 'Boutique e-commerce d’ustensiles et cuisine marocaine axée sur la commande invité sans compte, les variantes produits, les ventes flash à expiration automatique et les bons PDF pour WhatsApp.'
+      },
+      overview: {
+        en: 'Awani Wlad Lhaj focuses on traditional Moroccan cookware, stainless steel pots, tagines, and household tableware. Its user experience is tailored to local purchasing habits: customers select product sizes and finishes without creating an account, benefit from timed flash sales that automatically revert on expiration, and generate an itemized PDF order ready to share over WhatsApp.',
+        fr: 'Awani Wlad Lhaj met en valeur les ustensiles de cuisine, tajines, marmites inox et arts de la table marocains. Le parcours répond aux usages locaux : choix des tailles et finitions sans inscription obligatoire, ventes flash minutées qui expirent automatiquement et génération d’un récapitulatif PDF détaillé prêt à partager sur WhatsApp.'
+      },
+      requirements: [
+        { en: 'Allow customers to place structured orders quickly without mandatory account registration', fr: 'Permettre aux clients de commander rapidement sans création de compte obligatoire' },
+        { en: 'Generate itemized PDF order sheets containing references, selected variants, quantities, and totals for WhatsApp sharing', fr: 'Générer des bons de commande PDF détaillés (références, variantes, quantités, totaux) prêts pour WhatsApp' },
+        { en: 'Automate flash sales and promotional countdowns so discounts expire on schedule without manual intervention', fr: 'Automatiser les ventes flash et comptes à rebours afin que les remises expirent automatiquement à l’heure prévue' },
+        { en: 'Provide back-office control over products, variations, flash-sale schedules, and incoming orders', fr: 'Offrir un espace d’administration pour les produits, variantes, promotions flash et commandes' }
+      ],
+      functionalities: [
+        { en: 'Product catalog with size and finish/color variations updating pricing dynamically', fr: 'Catalogue produits avec variantes (tailles, finitions) mettant à jour le tarif en direct' },
+        { en: 'Streamlined guest checkout workflow without registration friction', fr: 'Parcours de commande invité fluide sans inscription préalable' },
+        { en: 'WhatsApp ordering workflow paired with automatic itemized PDF order generation', fr: 'Flux de commande WhatsApp accompagné de la génération automatique du bon PDF détaillé' },
+        { en: 'Flash sales & promotional offers with live countdown timers and automatic expiration rules', fr: 'Ventes flash et offres promotionnelles avec compte à rebours et retour automatique au prix initial' },
+        { en: 'Product administration, promotion scheduling, and order management interface', fr: 'Administration des produits, programmation des promotions et suivi des commandes' }
+      ],
+      responsibilities: [
+        { en: 'Designed the guest checkout flow and WhatsApp-friendly itemized PDF order structure', fr: 'Conception du parcours de commande invité et du format de bon de commande PDF WhatsApp' },
+        { en: 'Defined flash-sale timing rules and automatic price reversion logic on expiration', fr: 'Définition des règles d’expiration automatique des ventes flash et rétablissement des prix' },
+        { en: 'Crafted the Moroccan-inspired commercial UI and product/order administration screens', fr: 'Création de l’identité visuelle commerciale et des écrans d’administration produits/commandes' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Eliminating ordering errors when customers confirm multi-item orders via WhatsApp', fr: 'Éliminer les erreurs de saisie lors des commandes multi-articles sur WhatsApp' },
+          solution: { en: 'Built an itemized PDF order generator embedding product references, chosen sizes/colors, applied discounts, and exact MAD totals alongside a clean message summary.', fr: 'Génération d’un bon PDF structuré incluant références, tailles/couleurs, remises et totaux en MAD accompagné d’un message récapitulatif clair.' }
+        },
+        {
+          challenge: { en: 'Ensuring flash-sale discounts never remain active after the promotion window ends', fr: 'Garantir qu’aucune remise flash ne reste active après l’échéance prévue' },
+          solution: { en: 'Bound promotional pricing to explicit expiration timestamps evaluated consistently across catalog views, cart calculations, and checkout.', fr: 'Association des prix promotionnels à un horodatage d’expiration évalué de manière cohérente sur le catalogue, le panier et la commande.' }
+        }
+      ],
+      technologies: ['E-commerce UX', 'JavaScript', 'HTML5', 'CSS3', 'PDF Generation', 'WhatsApp Workflow'],
+      cover: lang => `assets/projects/awani-wlad-lhaj-${lang}.png`,
+      screenshots: lang => [
+        { src: `assets/projects/awani-wlad-lhaj-${lang}.png`, caption: { en: 'Cookware Storefront & Live Flash Sale Countdown Ribbon', fr: 'Boutique cuisine & bandeau de vente flash en direct' }, kind: 'ui' },
+        { src: 'assets/projects/awani-wlad-lhaj-checkout.png', caption: { en: 'Guest Checkout — WhatsApp Order Preview & Itemized PDF Generation', fr: 'Commande invité — Aperçu WhatsApp & génération du PDF détaillé' }, kind: 'ui' },
+        { src: 'assets/projects/awani-wlad-lhaj-admin.png', caption: { en: 'Promotion & Flash Sale Scheduling Administration Panel', fr: 'Administration des ventes flash et programmation des durées' }, kind: 'ui' },
+        { src: 'assets/projects/awani-wlad-lhaj-mobile.png', caption: { en: 'Mobile Storefront Interface (390px)', fr: 'Interface mobile de la boutique (390px)' }, kind: 'mobile' }
+      ]
+    },
+
+    // =========================================================================
+    // 05 — ODOO ERP
+    // =========================================================================
+    {
+      slug: 'odoo-erp',
+      num: '05',
+      featured: true,
+      title: 'Odoo ERP',
+      categories: ['erp'],
+      categoryLabel: { en: 'ERP Implementation & Project Management', fr: 'Implémentation ERP & Gestion de Projet' },
+      role: { en: 'Project Manager', fr: 'Chef de Projet' },
+      duration: { en: 'Sep 2026 – Nov 2026 (Completed)', fr: 'Sept. 2026 – Nov. 2026 (Terminé)' },
+      teamSize: { en: '4 people', fr: '4 personnes' },
+      statusBadge: { en: 'Completed · Nov 2026', fr: 'Terminé · Nov. 2026' },
+      shortDesc: {
+        en: 'Led a four-person implementation team (September – November 2026) configuring Odoo ERP for a timber retailer across Purchasing, Sales, Inventory, and Human Resources.',
+        fr: 'Pilotage d’une équipe de 4 personnes (Septembre – Novembre 2026) pour déployer Odoo ERP chez un négociant en bois : Achats, Ventes, Stocks et Ressources Humaines.'
+      },
+      overview: {
+        en: 'Between September 2026 and November 2026, I served as Project Manager leading a four-person team to implement Odoo ERP for a timber retailer. The project concluded in November 2026 after aligning the client’s operational workflows across Purchasing, Sales, Inventory, and Human Resources inside one unified ERP platform.',
+        fr: 'De septembre 2026 à novembre 2026, j’ai assuré le rôle de Chef de Projet à la tête d’une équipe de quatre personnes pour l’implémentation d’Odoo ERP chez un négociant en bois. Le projet s’est achevé en novembre 2026 avec la mise en place cohérente des modules Achats, Ventes, Stocks et Ressources Humaines.'
+      },
+      requirements: [
+        { en: 'Unify purchasing, commercial sales, wood inventory, and HR records inside a single ERP system', fr: 'Unifier les achats, les ventes, les stocks de bois et les ressources humaines dans un même ERP' },
+        { en: 'Translate the timber retailer’s operational processes into clear Odoo workflows', fr: 'Traduire les processus métier du négociant en bois en flux Odoo opérationnels' },
+        { en: 'Coordinate a four-person delivery team across modules within the September – November 2026 window', fr: 'Coordonner une équipe de quatre personnes sur l’ensemble des modules entre septembre et novembre 2026' },
+        { en: 'Ensure operational teams could adopt the configured workflows smoothly at handover', fr: 'Assurer une adoption fluide des nouveaux processus par les équipes lors de la livraison' }
+      ],
+      functionalities: [
+        { en: 'Purchasing module: supplier management, purchase orders, reception controls, and vendor billing', fr: 'Module Achats : fournisseurs, commandes d’achat, réceptions et contrôle facturation' },
+        { en: 'Sales module: customer quotations, order validation, and delivery-linked invoicing', fr: 'Module Ventes : devis clients, validation des commandes et facturation liée aux livraisons' },
+        { en: 'Inventory module: structured wood stock locations, incoming/outgoing movements, and replenishment tracking', fr: 'Module Stocks : emplacements de stockage bois, mouvements d’entrée/sortie et suivi des niveaux' },
+        { en: 'Human Resources module: employee directory, internal organization, and access roles', fr: 'Module Ressources Humaines : dossiers employés, organisation interne et droits d’accès' },
+        { en: 'Cross-department business workflow configuration connecting purchasing directly to inventory and sales', fr: 'Paramétrage des processus transverses reliant achats, stocks et ventes' }
+      ],
+      responsibilities: [
+        { en: 'Project Manager coordinating task allocation and milestones for a 4-person team (Sep – Nov 2026)', fr: 'Chef de Projet pilotant la répartition des tâches et les jalons d’une équipe de 4 personnes (Sept. – Nov. 2026)' },
+        { en: 'Conducted client requirements analysis across purchasing, sales, inventory, and HR stakeholders', fr: 'Analyse des besoins métier auprès des équipes achats, ventes, stocks et RH' },
+        { en: 'Supervised Odoo module configuration, end-to-end workflow testing, and final handover completed in November 2026', fr: 'Supervision du paramétrage Odoo, des tests de bout en bout et de la livraison finale en novembre 2026' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Aligning four interdependent departments without creating disconnected configurations', fr: 'Aligner quatre départements interdépendants sans créer de configurations isolées' },
+          solution: { en: 'Established shared master data rules and cross-module integration checkpoints reviewed jointly by all four team members.', fr: 'Définition de règles communes de données de référence et de points de validation transverses partagés par les quatre membres de l’équipe.' }
+        },
+        {
+          challenge: { en: 'Delivering all four Odoo operational pillars within a focused 3-month schedule', fr: 'Livrer les quatre pôles Odoo dans un calendrier resserré de trois mois' },
+          solution: { en: 'Structured delivery into clear phases (scoping, configuration, dry-run validation, user handover) enabling successful completion in November 2026.', fr: 'Découpage en phases claires (cadrage, paramétrage, tests en conditions réelles, passation) permettant la clôture en novembre 2026.' }
+        }
+      ],
+      technologies: ['Odoo', 'ERP Implementation', 'Project Management', 'Purchasing', 'Sales', 'Inventory', 'HR'],
+      cover: () => 'assets/projects/odoo-erp-overview.png',
+      screenshots: () => [
+        { src: 'assets/projects/odoo-erp-overview.png', caption: { en: 'Odoo ERP Four-Department Architecture Overview (Illustrative Architecture View)', fr: 'Vue d’architecture des 4 départements Odoo ERP (Schéma illustratif)' }, kind: 'mockup' },
+        { src: 'assets/projects/odoo-erp-inventory.png', caption: { en: 'Implementation Phases & Cross-Module Data Flow (Sep – Nov 2026 · Illustrative View)', fr: 'Phases d’implémentation & flux inter-modules (Sept. – Nov. 2026 · Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    },
+
+    // =========================================================================
+    // 06 — MADRASTI
+    // =========================================================================
+    {
+      slug: 'madrasti',
+      num: '06',
+      featured: true,
+      title: 'MADRASTI',
+      categories: ['education', 'erp', 'web'],
+      categoryLabel: { en: 'School Management Platform / Educational ERP', fr: 'Plateforme de Gestion Scolaire / ERP Éducatif' },
+      role: { en: 'Product Architect & Full-Stack Developer', fr: 'Architecte Produit & Développeur Full-Stack' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Concept & Work in Progress', fr: 'Concept & Projet en Cours' },
+      shortDesc: {
+        en: 'School management ERP concept adapted to Moroccan educational institutions, uniting Administration, Teachers, Students, and Parents with grading (/20), timetables, attendance, and QR student cards.',
+        fr: 'Concept d’ERP de gestion scolaire adapté aux établissements marocains, réunissant Administration, Enseignants, Élèves et Parents : notes (/20), emplois du temps, absences et cartes scolaires QR.'
+      },
+      overview: {
+        en: 'MADRASTI — Gestion Scolaire is an educational ERP concept and prototype in progress tailored to Moroccan schools. Its architecture connects four role-specific interfaces (Administration, Teachers, Students, and Parents) around a unified academic data model covering the /20 grading system, schedules, attendance tracking, homework vs. course materials, and printable/digital student ID cards with QR verification.',
+        fr: 'MADRASTI — Gestion Scolaire est un concept et prototype en cours d’ERP éducatif adapté aux établissements marocains. Son architecture relie quatre interfaces dédiées (Administration, Enseignants, Élèves et Parents) autour d’un socle unique : notation sur 20, emplois du temps, présences, devoirs et supports de cours, ainsi que cartes scolaires imprimables et numériques à QR code.'
+      },
+      requirements: [
+        { en: 'Provide four dedicated role-based portals (Administration, Teachers, Students, Parents) with strict data scoping', fr: 'Proposer quatre portails distincts (Administration, Enseignants, Élèves, Parents) avec cloisonnement strict des données' },
+        { en: 'Support Moroccan academic standards including /20 grading, subject coefficients, and weighted report cards', fr: 'Intégrer les standards scolaires marocains : notation sur 20, coefficients par matière et bulletins pondérés' },
+        { en: 'Prevent classroom, teacher, or class overlaps during weekly timetable planning', fr: 'Prévenir les conflits de salle, d’enseignant ou de classe lors de la création des emplois du temps' },
+        { en: 'Combine physical printable student cards (85.6 × 54 mm recto/verso) with a modern digital student pass and QR verification', fr: 'Associer des cartes scolaires imprimables (85,6 × 54 mm recto/verso) à une carte numérique élève vérifiable par QR code' }
+      ],
+      functionalities: [
+        { en: 'Four synchronized interfaces: Administration, Teachers, Students, and Parents (multi-child support)', fr: 'Quatre interfaces synchronisées : Administration, Enseignants, Élèves et Parents (suivi multi-enfants)' },
+        { en: 'Student management, teacher management, class/subject organization, and weekly timetables with conflict detection', fr: 'Gestion des élèves, enseignants, classes/matières et emplois du temps avec détection de conflits' },
+        { en: 'Grades and evaluations (/20), automatic weighted averages, academic report cards, and attendance tracking', fr: 'Notes et évaluations (/20), moyennes pondérées automatiques, bulletins scolaires et suivi des présences/absences' },
+        { en: 'Homework assignments (deadlines, submissions, grading) separated cleanly from read-only course materials', fr: 'Devoirs (échéances, remises, notation) distincts des supports de cours en consultation libre' },
+        { en: 'Examination scheduling, targeted class announcements, notifications, and parent–teacher communication', fr: 'Calendrier des examens, annonces ciblées par classe, notifications et communication parents–enseignants' },
+        { en: 'Printable recto/verso student ID cards (85.6 × 54 mm), digital student wallet card, and QR code verification', fr: 'Cartes scolaires imprimables recto/verso (85,6 × 54 mm), carte numérique portefeuille et vérification QR code' }
+      ],
+      responsibilities: [
+        { en: 'Defined the multi-role educational ERP architecture, permissions matrix, and Moroccan academic workflows', fr: 'Conception de l’architecture ERP multi-rôles, de la matrice de permissions et des flux scolaires marocains' },
+        { en: 'Designed the SaaS UI system (Light/Dark modes, dashboards, timetables, and distinct print vs. digital student cards)', fr: 'Design de l’interface SaaS (modes clair/sombre, tableaux de bord, emplois du temps et cartes imprimées/numériques)' },
+        { en: 'Prototyped core modules and visual specifications as an ongoing software architecture showcase', fr: 'Prototypage des modules clés et des spécifications visuelles dans le cadre d’un projet évolutif' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Designing four distinct user journeys without duplicating academic data or breaking privacy boundaries', fr: 'Concevoir quatre parcours utilisateurs distincts sans dupliquer les données ni compromettre la confidentialité' },
+          solution: { en: 'Structured role-scoped views over a single shared relational model so teacher grade/attendance updates propagate immediately to the relevant student, parent, and administration.', fr: 'Vues cloisonnées par rôle sur un modèle relationnel unique afin que chaque saisie enseignant se répercute uniquement vers l’élève, le parent et l’administration concernés.' }
+        },
+        {
+          challenge: { en: 'Balancing print precision for physical student ID cards with mobile usability for digital passes', fr: 'Concilier la précision d’impression des cartes physiques avec la praticité mobile d’une carte numérique' },
+          solution: { en: 'Separated the Admin Card Studio (ISO 85.6 × 54 mm recto/verso layout with batch PDF export) from the Student Digital Pass (wallet-style full-screen view with QR verification).', fr: 'Séparation entre le studio d’impression admin (format ISO 85,6 × 54 mm recto/verso en lot PDF) et la carte numérique élève plein écran avec QR code.' }
+        }
+      ],
+      technologies: ['Educational ERP', 'RBAC Architecture', 'JavaScript', 'HTML5', 'CSS3', 'PDF & QR Design', 'UI/UX'],
+      cover: lang => `assets/projects/madrasti-${lang}.png`,
+      screenshots: lang => [
+        { src: `assets/projects/madrasti-${lang}.png`, caption: { en: 'Administration Analytics Dashboard & KPIs (Concept Prototype)', fr: 'Tableau de bord analytique Administration & KPIs (Prototype concept)' }, kind: 'mockup' },
+        { src: 'assets/projects/madrasti-login.png', caption: { en: 'Four-Role Educational Portal Entry — Admin, Teacher, Student, Parent (Concept)', fr: 'Accès aux 4 espaces — Administration, Enseignant, Élève, Parent (Concept)' }, kind: 'mockup' },
+        { src: 'assets/projects/madrasti-timetable.png', caption: { en: 'Weekly Timetable Grid & Scheduling Conflict Detection (Concept)', fr: 'Emploi du temps hebdomadaire & détection de conflits (Concept)' }, kind: 'mockup' },
+        { src: 'assets/projects/madrasti-cards.png', caption: { en: 'Student Card Studio — 85.6 × 54 mm Recto/Verso & QR Code (Concept)', fr: 'Studio Cartes Scolaires — Recto/Verso 85,6 × 54 mm & QR Code (Concept)' }, kind: 'mockup' },
+        { src: 'assets/projects/madrasti-student.png', caption: { en: 'Student Portal — Modern Digital Wallet Student Card (Concept)', fr: 'Portail Élève — Carte scolaire numérique type portefeuille (Concept)' }, kind: 'mockup' },
+        { src: 'assets/projects/madrasti-mobile.png', caption: { en: 'Mobile Interface Preview (390px · Concept)', fr: 'Aperçu interface mobile (390px · Concept)' }, kind: 'mobile' }
+      ]
+    },
+
+    // =========================================================================
+    // 07 — ALAMI JOUETS (Additional Project)
+    // =========================================================================
+    {
+      slug: 'alami-jouets',
+      num: '07',
+      featured: false,
+      title: 'Alami Jouets',
+      categories: ['ecommerce', 'web'],
+      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue' },
+      role: { en: 'Freelance Full-Stack Developer', fr: 'Développeur Full-Stack Freelance' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Client E-commerce Project', fr: 'Projet E-commerce Client' },
+      shortDesc: {
+        en: 'Multilingual online toy store designed for intuitive browsing by age and category, responsive mobile shopping, and straightforward order administration.',
+        fr: 'Boutique en ligne multilingue de jouets conçue pour une navigation intuitive par âge et catégorie, des achats fluides sur mobile et une gestion simple des commandes.'
+      },
+      overview: {
+        en: 'Alami Jouets is a multilingual e-commerce storefront built to help parents and gift buyers browse toys by category and age group effortlessly, especially on smartphones, while enabling the store team to manage catalog items and incoming orders.',
+        fr: 'Alami Jouets est une boutique e-commerce multilingue permettant aux parents de parcourir les jouets par catégorie et tranche d’âge facilement, notamment sur mobile, tout en offrant à l’équipe une gestion simple du catalogue et des commandes.'
+      },
+      requirements: [
+        { en: 'Support multilingual navigation and product presentation for a broad customer base', fr: 'Proposer une navigation et des fiches produits multilingues accessibles à tous les clients' },
+        { en: 'Organize toys cleanly into browsable categories with mobile-friendly product cards', fr: 'Organiser les jouets par catégories claires avec des cartes produits adaptées au mobile' },
+        { en: 'Deploy reliably on shared hosting with straightforward catalog maintenance', fr: 'Déployer de manière fiable en production avec une administration simple du catalogue' }
+      ],
+      functionalities: [
+        { en: 'Multilingual storefront interface and structured toy categories', fr: 'Interface boutique multilingue et catégories de jouets structurées' },
+        { en: 'Responsive catalog browsing, product sheets, and shopping cart', fr: 'Navigation catalogue responsive, fiches détaillées et panier' },
+        { en: 'Order management and hosting deployment support', fr: 'Suivi des commandes et accompagnement à la mise en ligne' }
+      ],
+      responsibilities: [
+        { en: 'Developed the multilingual storefront and responsive layout', fr: 'Développement de la boutique multilingue et de l’interface responsive' },
+        { en: 'Configured production deployment and ongoing client technical support', fr: 'Mise en production, configuration de l’hébergement et support client' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Presenting a large, colorful toy catalog clearly on small mobile screens', fr: 'Présenter un catalogue varié de jouets de façon lisible sur petit écran' },
+          solution: { en: 'Designed clean category filters and balanced product grids prioritizing image clarity and quick cart actions.', fr: 'Conception de filtres par catégorie et d’une grille épurée mettant en valeur les visuels et l’accès rapide au panier.' }
+        }
+      ],
+      technologies: ['E-commerce', 'Multilingual Web', 'Responsive UI', 'Production Deployment'],
+      cover: () => 'assets/projects/alami-jouets.png',
+      screenshots: () => [
+        { src: 'assets/projects/alami-jouets.png', caption: { en: 'Alami Jouets Multilingual Storefront Overview (Illustrative Concept Mockup)', fr: 'Aperçu de la boutique multilingue Alami Jouets (Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    },
+
+    // =========================================================================
+    // 08 — LA FAMILLE STORE (Additional Project)
+    // =========================================================================
+    {
+      slug: 'la-famille-store',
+      num: '08',
+      featured: false,
+      title: 'La Famille Store',
+      categories: ['ecommerce', 'web'],
+      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue' },
+      role: { en: 'Freelance Full-Stack Developer', fr: 'Développeur Full-Stack Freelance' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Client E-commerce Project', fr: 'Projet E-commerce Client' },
+      shortDesc: {
+        en: 'Multilingual family retail online store offering clean multi-department browsing, mobile-first shopping flows, and back-office product and order tracking.',
+        fr: 'Boutique en ligne multilingue dédiée aux articles familiaux, alliant navigation multi-rayons claire, expérience mobile fluide et gestion back-office des commandes.'
+      },
+      overview: {
+        en: 'La Famille Store was built as a versatile multilingual retail storefront covering everyday family products. The platform emphasizes fast product discovery, clear pricing, responsive mobile usability, and reliable production hosting.',
+        fr: 'La Famille Store a été développée comme boutique multilingue polyvalente dédiée aux essentiels de la famille, avec un accent fort sur la rapidité de navigation, la lisibilité sur mobile et la fiabilité en production.'
+      },
+      requirements: [
+        { en: 'Support multiple product departments in a unified multilingual storefront', fr: 'Réunir plusieurs rayons produits dans une boutique multilingue cohérente' },
+        { en: 'Optimize mobile checkout speed for social-media and smartphone traffic', fr: 'Optimiser la rapidité de commande sur smartphone pour le trafic mobile' },
+        { en: 'Simplify routine product updates and order follow-up for store staff', fr: 'Simplifier la mise à jour quotidienne des articles et le suivi des commandes' }
+      ],
+      functionalities: [
+        { en: 'Multi-department product catalog with multilingual interface', fr: 'Catalogue multi-rayons avec interface multilingue' },
+        { en: 'Responsive product detail views and streamlined cart workflow', fr: 'Fiches produits responsives et parcours panier optimisé' },
+        { en: 'Back-office product updates, order monitoring, and production hosting', fr: 'Back-office de gestion produits, suivi des commandes et mise en ligne' }
+      ],
+      responsibilities: [
+        { en: 'Implemented the multilingual e-commerce storefront and responsive UI', fr: 'Développement de la boutique e-commerce multilingue et du design responsive' },
+        { en: 'Deployed the platform and provided post-launch client support', fr: 'Déploiement en production et accompagnement technique post-lancement' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Keeping navigation simple across diverse retail categories', fr: 'Garder une navigation simple malgré des rayons produits variés' },
+          solution: { en: 'Organized clear top-level department filters and consistent card layouts across desktop and mobile.', fr: 'Mise en place de filtres par rayon clairs et de cartes homogènes sur ordinateur et mobile.' }
+        }
+      ],
+      technologies: ['E-commerce', 'Multilingual Web', 'Responsive UI', 'Hostinger'],
+      cover: () => 'assets/projects/la-famille-store.png',
+      screenshots: () => [
+        { src: 'assets/projects/la-famille-store.png', caption: { en: 'La Famille Store Retail Platform Overview (Illustrative Concept Mockup)', fr: 'Aperçu de la boutique La Famille Store (Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    },
+
+    // =========================================================================
+    // 09 — TRAITEUR AL AKHAWIN (Additional Project)
+    // =========================================================================
+    {
+      slug: 'traiteur-al-akhawin',
+      num: '09',
+      featured: false,
+      title: 'Traiteur Al Akhawin',
+      categories: ['corporate', 'web'],
+      categoryLabel: { en: 'Corporate Website', fr: 'Site Vitrine' },
+      role: { en: 'Freelance Web Developer', fr: 'Développeur Web Freelance' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Event Catering Showcase', fr: 'Site Vitrine Traiteur' },
+      shortDesc: {
+        en: 'Event catering showcase website presenting Moroccan reception menus, wedding and corporate packages, and a direct booking inquiry pathway.',
+        fr: 'Site vitrine de traiteur présentant les menus de réception, les formules mariages et événements professionnels ainsi qu’un accès direct aux demandes de réservation.'
+      },
+      overview: {
+        en: 'Traiteur Al Akhawin is a refined showcase website created for a Moroccan catering service. It highlights reception specialties, event packages for weddings and corporate gatherings, and clear contact options so prospective clients can inquire directly from mobile or desktop.',
+        fr: 'Traiteur Al Akhawin est un site vitrine élégant conçu pour un service traiteur. Il met en valeur les prestations culinaires, les formules pour mariages et événements d’entreprise ainsi que des points de contact directs sur mobile et ordinateur.'
+      },
+      requirements: [
+        { en: 'Convey hospitality quality and Moroccan culinary presentation visually', fr: 'Refléter la qualité de service et l’art culinaire marocain par une identité soignée' },
+        { en: 'Organize catering formulas clearly for weddings, private celebrations, and corporate events', fr: 'Structurer clairement les formules pour mariages, réceptions privées et événements corporate' },
+        { en: 'Make quote requests and direct phone/message contact effortless on smartphones', fr: 'Faciliter la demande de devis et la prise de contact directe sur mobile' }
+      ],
+      functionalities: [
+        { en: 'Structured presentation of catering services, menus, and event packages', fr: 'Présentation structurée des prestations, menus et formules événementielles' },
+        { en: 'Mobile-responsive layout with fast loading pages', fr: 'Mise en page responsive avec chargement rapide' },
+        { en: 'Direct event inquiry and contact section', fr: 'Section de contact et de demande de devis événementiel' }
+      ],
+      responsibilities: [
+        { en: 'Designed and developed the responsive showcase website', fr: 'Conception et développement complet du site vitrine responsive' },
+        { en: 'Deployed the live site and configured domain/hosting', fr: 'Mise en ligne et configuration de l’hébergement' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Presenting rich event service details while keeping mobile navigation concise', fr: 'Présenter des prestations variées tout en gardant une navigation mobile concise' },
+          solution: { en: 'Structured content into focused visual sections leading directly to the booking inquiry area.', fr: 'Découpage en sections visuelles claires guidant naturellement vers la prise de contact.' }
+        }
+      ],
+      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'Hostinger'],
+      cover: () => 'assets/projects/traiteur-al-akhawin.png',
+      screenshots: () => [
+        { src: 'assets/projects/traiteur-al-akhawin.png', caption: { en: 'Traiteur Al Akhawin Event Catering Showcase (Illustrative Concept Mockup)', fr: 'Aperçu du site vitrine Traiteur Al Akhawin (Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    },
+
+    // =========================================================================
+    // 10 — CARIVO (Additional Project)
+    // =========================================================================
+    {
+      slug: 'carivo',
+      num: '10',
+      featured: false,
+      title: 'CARIVO',
+      categories: ['erp', 'web'],
+      categoryLabel: { en: 'Business Management Application', fr: 'Application de Gestion Métier' },
+      role: { en: 'Full-Stack Developer', fr: 'Développeur Full-Stack' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Fleet & Rental App', fr: 'Gestion Location Véhicules' },
+      shortDesc: {
+        en: 'Car rental management application centralizing fleet availability, client bookings, rental contracts, and operational follow-up.',
+        fr: 'Application de gestion de location de véhicules centralisant la disponibilité de la flotte, les réservations clients, les contrats et le suivi opérationnel.'
+      },
+      overview: {
+        en: 'CARIVO is a business management application built for car rental agencies to replace manual contract sheets and scattered calendars. It helps staff monitor vehicle status, track active bookings, store customer records, and generate structured rental contract documents.',
+        fr: 'CARIVO est une application de gestion conçue pour les agences de location de voitures afin de remplacer les suivis manuels. Elle permet de contrôler l’état de la flotte, suivre les réservations en cours, gérer les dossiers clients et éditer les contrats de location.'
+      },
+      requirements: [
+        { en: 'Provide immediate visibility into available, rented, and maintenance vehicles', fr: 'Offrir une visibilité immédiate sur les véhicules disponibles, loués ou en entretien' },
+        { en: 'Track customer bookings, rental dates, and contract documentation centrally', fr: 'Centraliser les réservations clients, périodes de location et documents contractuels' },
+        { en: 'Protect agency records with role-based access and structured database storage', fr: 'Sécuriser les données d’agence via une gestion des accès et une base structurée' }
+      ],
+      functionalities: [
+        { en: 'Vehicle fleet directory with live status indicators (Available, Rented, Maintenance)', fr: 'Répertoire de la flotte avec statuts en temps réel (Disponible, Loué, Entretien)' },
+        { en: 'Booking schedule, customer dossiers, and rental contract tracking', fr: 'Planning des réservations, dossiers clients et suivi des contrats de location' },
+        { en: 'Printable contract summaries and operational overview dashboard', fr: 'Synthèses de contrats imprimables et tableau de suivi opérationnel' }
+      ],
+      responsibilities: [
+        { en: 'Designed the relational database schema for vehicles, clients, bookings, and contracts', fr: 'Conception de la base relationnelle (véhicules, clients, réservations, contrats)' },
+        { en: 'Built the business logic, booking workflow, and operational management UI', fr: 'Développement de la logique métier, du suivi des réservations et de l’interface de gestion' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Preventing double-booking of vehicles across overlapping rental periods', fr: 'Éviter les doubles réservations de véhicules sur des périodes qui se chevauchent' },
+          solution: { en: 'Implemented date-range availability checks linked directly to vehicle status records before confirming new contracts.', fr: 'Mise en place de contrôles de disponibilité par plage de dates liés à l’état des véhicules avant validation.' }
+        }
+      ],
+      technologies: ['Business Software', 'SQL Database', 'Web Application', 'Role-Based Access', 'PDF Exports'],
+      cover: () => 'assets/projects/carivo.png',
+      screenshots: () => [
+        { src: 'assets/projects/carivo.png', caption: { en: 'CARIVO Fleet Availability & Rental Contracts View (Illustrative Concept Mockup)', fr: 'Interface flotte et contrats de location CARIVO (Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    },
+
+    // =========================================================================
+    // 11 — STOKI (Additional Project — Inventory & Desktop/Business ERP)
+    // =========================================================================
+    {
+      slug: 'stoki',
+      num: '11',
+      featured: false,
+      title: 'Stoki',
+      categories: ['erp', 'desktop'],
+      categoryLabel: { en: 'Inventory & Desktop Business Software', fr: 'Gestion de Stock & Logiciel Métier' },
+      role: { en: 'Software Developer', fr: 'Développeur Logiciel' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'Inventory & Transfers', fr: 'Inventaire & Transferts' },
+      shortDesc: {
+        en: 'Daily inventory control and inter-warehouse stock transfer software built for fast counting, stock movement traceability, and structured reporting.',
+        fr: 'Logiciel d’inventaire quotidien et de transferts de stock entre dépôts conçu pour des comptages rapides, la traçabilité des mouvements et le reporting structuré.'
+      },
+      overview: {
+        en: 'Stoki streamlines daily inventory verification and inter-depot stock transfers. Built for operational speed and accuracy, it helps teams reconcile daily counts, track items moving between central warehouses and branches, flag low-stock thresholds, and export clean inventory ledgers.',
+        fr: 'Stoki simplifie l’inventaire quotidien et les transferts de marchandises entre dépôts. Pensé pour la rapidité opérationnelle, il aide les équipes à rapprocher les comptages journaliers, suivre les transferts entre entrepôt central et points de vente, alerter sur les seuils bas et exporter des états de stock propres.'
+      },
+      requirements: [
+        { en: 'Record daily inventory counts quickly with clear variance visibility', fr: 'Enregistrer rapidement les inventaires quotidiens avec visibilité sur les écarts' },
+        { en: 'Trace every stock transfer between source warehouse and destination branch', fr: 'Tracer chaque transfert de stock entre dépôt d’origine et destination' },
+        { en: 'Support structured database storage and exportable PDF/Excel stock reports', fr: 'Assurer un stockage relationnel fiable et des exports PDF/Excel exploitables' }
+      ],
+      functionalities: [
+        { en: 'Daily inventory counting workflow and discrepancy tracking', fr: 'Saisie d’inventaire quotidien et suivi des écarts de stock' },
+        { en: 'Inter-warehouse transfer slips with source, destination, and validation status', fr: 'Bons de transfert inter-dépôts avec origine, destination et statut de validation' },
+        { en: 'Low-stock alerts, role-based access control, and PDF/Excel stock exports', fr: 'Alertes de stock faible, gestion des accès et exports PDF/Excel' }
+      ],
+      responsibilities: [
+        { en: 'Designed relational stock and transfer tables for accurate movement history', fr: 'Conception des tables relationnelles de stock et d’historique des transferts' },
+        { en: 'Implemented business rules, inventory reconciliation views, and export utilities', fr: 'Développement des règles métier, écrans d’inventaire et outils d’export' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Maintaining exact stock balances during frequent inter-depot transfers', fr: 'Maintenir l’exactitude des soldes lors de transferts inter-dépôts fréquents' },
+          solution: { en: 'Modeled stock adjustments as explicit transactional ledger entries linking outbound and inbound depot records.', fr: 'Modélisation des mouvements sous forme d’écritures transactionnelles reliant sorties et entrées entre dépôts.' }
+        }
+      ],
+      technologies: ['C# / .NET', 'SQL Database', 'Inventory Management', 'Stock Transfers', 'Excel & PDF Exports'],
+      cover: () => 'assets/projects/stoki.png',
+      screenshots: () => [
+        { src: 'assets/projects/stoki.png', caption: { en: 'Stoki Daily Inventory & Inter-Depot Transfers Console (Illustrative Concept Mockup)', fr: 'Console d’inventaire quotidien & transferts Stoki (Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    }
+  ]
+};

@@ -4,23 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adham Taha — Full-Stack Developer | ERP &amp; Business Applications | Tangier, Morocco</title>
-<meta name="description" content="Adham Taha, Full-Stack Developer in Tangier, Morocco specializing in ERP systems, Odoo implementation, C#/.NET, PHP, web and desktop business applications. Explore live interactive demos.">
+<meta name="description" content="Adham Taha, Full-Stack Developer in Tangier, Morocco specializing in ERP systems, Odoo implementation, C#/.NET, PHP, web and desktop business applications. Explore detailed project case studies.">
 <meta name="keywords" content="Adham Taha, Full-Stack Developer Morocco, Full-Stack Developer Tangier, Développeur Full Stack Tanger, ERP Developer Morocco, Odoo Developer, Software Developer, Web Developer, Business Applications Developer">
 <meta name="author" content="Adham Taha">
 <meta name="theme-color" content="#070709">
 <meta property="og:title" content="Adham Taha — Full-Stack Developer | ERP &amp; Business Applications">
-<meta property="og:description" content="Explore Adham Taha's portfolio and live interactive software demonstrations: corporate IT solutions, intelligent e-commerce platforms, and a Moroccan school management ERP.">
+<meta property="og:description" content="Explore Adham Taha's software engineering portfolio and detailed case studies across ERP systems, e-commerce platforms, corporate websites, and business applications.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Adham Taha — Full-Stack Developer | ERP &amp; Business Applications">
-<meta name="twitter:description" content="Web, desktop, e-commerce and ERP projects with interactive demos from Tangier, Morocco.">
+<meta name="twitter:description" content="Web, desktop, e-commerce and ERP case studies from Tangier, Morocco.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/at.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/css/projects.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,6 +59,7 @@
   ]
 }
 </script>
+<script defer src="assets/js/projects-data.js"></script>
 <script defer src="app.js"></script>
 <script defer src="orbit.js"></script>
 </head>
@@ -201,22 +203,19 @@
   <section class="block reveal" id="projects">
     <div id="work" class="anchor-alias" aria-hidden="true"></div>
     <div class="index">03 <i></i> <span data-fr="Réalisations">Selected Work</span></div>
-    <div class="section-head projects-head">
-      <div>
-        <h2 data-fr="Projets phares">Featured projects</h2>
-        <p class="section-sub" data-fr="Quatre démonstrations interactives fonctionnelles et deux études de cas ERP détaillées. Ouvrez chaque projet pour explorer ses fonctionnalités.">Four fully interactive live applications and two detailed ERP case studies. Launch any demo to interact with real workflows directly in your browser.</p>
-      </div>
-      <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+    <div class="section-head">
+      <h2 data-fr="Projets phares">Featured projects</h2>
+      <p class="section-sub" data-fr="Sélection de six projets clés en systèmes ERP, plateformes e-commerce, sites corporate et applications métier. Cliquez sur un projet pour consulter son étude de cas complète.">Six featured projects spanning ERP implementations, e-commerce platforms, corporate websites, and business software. Select any project to open its dedicated case study.</p>
     </div>
 
-    <div id="cards" class="projects-grid"></div>
+    <div id="cards" class="p-grid"></div>
 
-    <details class="more" id="archive-details">
-      <summary>
-        <span data-fr="Autres projets réalisés (Archive)">Additional projects archive</span>
-      </summary>
-      <div id="archive" class="archive-grid"></div>
-    </details>
+    <div class="view-all-wrap">
+      <a href="projects/index.html" class="pill primary" id="view-all-projects">
+        <span data-fr="Voir tous les projets (11)">View All Projects</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
   </section>
 
   <!-- SKILLS -->
@@ -307,6 +306,7 @@
     <span>© 2026 Adham Taha · <span data-fr="Tanger, Maroc">Tangier, Morocco</span></span>
   </div>
   <div class="footer-links">
+    <a href="projects/index.html" data-fr="Tous les projets">All Projects</a>
     <a href="https://github.com/0darknight1" target="_blank" rel="noopener">GitHub</a>
     <a href="https://www.linkedin.com/in/adham-taha-694370285/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="Adham-Taha-CV.pdf" download data-fr="Télécharger CV">Download CV</a>
@@ -316,15 +316,10 @@
 
 <button id="back-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
-<dialog id="project-modal" aria-labelledby="projectTitle">
-  <button class="close" type="button" aria-label="Close">×</button>
-  <div id="detail"></div>
-</dialog>
-
 <noscript>
   <div class="noscript-banner">
-    JavaScript is required to explore interactive project details and demos.
-    <a href="Adham-Taha-CV.pdf">Download CV</a> · <a href="mailto:adhamth15@gmail.com">adhamth15@gmail.com</a>
+    JavaScript is required to view dynamic translations.
+    <a href="projects/index.html">View Projects</a> · <a href="Adham-Taha-CV.pdf">Download CV</a> · <a href="mailto:adhamth15@gmail.com">adhamth15@gmail.com</a>
   </div>
 </noscript>
 </body>
