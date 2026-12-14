@@ -1,40 +1,81 @@
-# Quality Assurance & Test Report — Portfolio Case-Study Architecture
+# Portfolio UI/UX Optimization & QA Test Report
 
 **Date:** 2026-12-14  
-**Environment:** Local PHP 8.5 static server & headless Google Chrome DevTools Protocol suite  
-**Deployment Target:** Hostinger Shared Hosting (`public_html`)
+**Scope:** Complete UI/UX refinement, layout density optimization, scroll animation fix, contrast/accessibility upgrade, SVG brand icons, 12th project integration (`Gestion des Optiques`), WebP image optimization, EN/FR translation audit, 15-viewport responsive audit, Lighthouse 12.8.2 audit, and Hostinger ZIP verification.
 
 ---
 
-## 1. Completed Architecture Changes
+## 1. Key Measurable Improvements
 
-- **Removed all public interactive demo applications** (`/demos/`) and unused heavy JS demo libraries (`assets/libraries/`), archiving them safely outside production at `C:\xampp\htdocs\Adham-Taha-Portfolio-Demos-Archive-BACKUP`.
-- **Dedicated Projects Listing Page (`/projects/index.html`)**: 3-column desktop / 2-column tablet / 1-column mobile clickable card grid covering all **11 projects** (6 Featured + 5 Additional) with smooth client-side filtering across all **7 categories** (`All Projects`, `Web Applications`, `E-commerce`, `ERP & Business Solutions`, `Corporate Websites`, `Educational Platforms`, `Desktop Applications`).
-- **11 Dedicated Individual Project Details Pages (`/projects/<slug>/index.html`)**: Real static URLs supporting direct navigation and browser refresh (`F5`) on Hostinger without server rewrites.
-- **Interactive Screenshot Gallery Lightbox**: Enlarge any screenshot, navigate prev/next via buttons or arrow keys, toggle fullscreen, close with `Escape`, and swipe on mobile touchscreens. Concept mockups are clearly labeled as illustrative mockups.
-- **State Preservation on Return**: Clicking **Back to Projects** restores the visitor's selected category filter and scroll position via `sessionStorage`.
-- **Homepage Integration**: Displays the 6 Featured Projects as clickable cards linking directly to `/projects/<slug>/index.html` plus a prominent **View All Projects** button linking to `/projects/index.html`.
-
----
-
-## 2. Automated Browser Verification Results
-
-| Verification Check | Details | Result |
-| :--- | :--- | :--- |
-| **Homepage (`index.html`)** | 6 featured project cards linking to `/projects/<slug>/index.html`, `"View All Projects"` CTA present, zero `demos/` links, zero broken images | **PASS** |
-| **Projects Listing (`/projects/index.html`)** | All 7 category filters tested (`all: 11, web: 9, ecommerce: 4, erp: 5, corporate: 2, education: 1, desktop: 1`), zero broken images | **PASS** |
-| **All 11 Case-Study Pages** | Loaded all 11 static URLs, verified headings, structured case-study sections, and screenshot galleries | **PASS** |
-| **Browser Refresh (`Page.reload`)** | Reloaded `/projects/veto-gc/index.html` directly — rendered `VETO-GC` cleanly | **PASS** |
-| **Screenshot Lightbox** | Opened cover screenshot (`1 / 2`), stepped next (`2 / 2`), closed via `Escape` key | **PASS** |
-| **Back-to-Projects State Restore** | Filtered to `ERP`, navigated to `VETO-GC`, clicked `Back to Projects` → restored `erp` filter (`5` cards) | **PASS** |
-| **EN/FR & Dark/Light Modes** | Tested switching to French (`← Retour aux projets`) and Light Mode on detail pages | **PASS** |
-| **Responsive Overflows** | Verified `0px` horizontal overflow at `320, 375, 430, 768, 1024, 1440px` on Home, Listing & Detail pages | **PASS** |
-| **Console & Network** | DevTools Runtime exception & HTTP 4xx/5xx listener across all 13 pages | **0 Console Errors / 0 Failed Requests** |
+| Metric | Before | After | Improvement |
+| --- | --- | --- | --- |
+| Homepage height (`1363×936`) | `8,223 px` | `6,485 px` | `-1,738 px (-21.1%)` |
+| Truncated project descriptions | `6 / 6` truncated (`66px` vs `88–111px`) | `0 / 6` truncated | 100% resolved |
+| Project image payload (`assets/projects/`) | `10.18 MB` (44 PNG/JPG) | `2.33 MB` (44 WebP + PNG/JPG fallback) | `-77%` size reduction |
+| Desktop navbar link font size | `11px` uppercase | `13.5px` medium + smooth underline | Improved legibility & FR fit |
+| Dark-mode helper/note text contrast | `~3.89:1` (`#71717A`) | `> 6.8:1` (`#B8B8C7` / `#9D9DAE`) | WCAG AA+ (`100` Accessibility) |
+| Skills 7th card (`AI-Assisted Development`) | `1/3` width (2/3 empty row) | `1212 px` full-width Row 3 | Balanced 3-row layout |
+| Total published projects | `11` | `12` (+ verified `Gestion des Optiques`) | Clean 4×3 desktop grid |
+| Filter bar rows (`1366px`) | Wrapped orphan filter | `1` balanced row (`7` filters) | Zero orphan filters |
+| Blank sections during fast scrolling | Opacity `0` on full sections | `minSectionOpacity: 1` always | Zero blank flashes |
+| Back-to-Top URL hash cleanup | Left `#contact` in URL | Clean URL via `history.replaceState` | Resolved |
 
 ---
 
-## 3. Bugs Caught & Fixed During QA
+## 2. Actual Measured Lighthouse 12.8.2 Results (Local HTTP Server)
 
-1. **Global `<header>` & `<nav>` CSS selector leak (`style.css`):** Visual inspection of `/projects/veto-gc/index.html` caught that `<header class="cs-hero">` inherited `position: fixed; top: 0` from the global `header` rule (and `<nav class="cs-pager">` would inherit mobile hiding from global `nav`). Scoped both rules strictly to `#site-header` and `#navigation` and visually re-verified the fixed page.
-2. **Card title trailing purple dot inconsistency (`projects.css`):** Removed inherited `h2::after` period on `.p-title` so project card headings match identically between Homepage and `/projects/`.
-3. **Mobile screenshot capture timing:** Re-captured `awani-wlad-lhaj-mobile.png` (`188 KB`) with full paint settle before removing `/demos/`.
+| Target | Performance | Accessibility | Best Practices | SEO | FCP | LCP | CLS | TBT |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Homepage (Desktop)** | **94** | **100** | **100** | **100** | `0.3 s` | `0.7 s` | `0` | `200 ms` |
+| **Homepage (Mobile)** | **96** | **100** | **100** | **100** | `1.2 s` | `2.7 s` | `0` | `70 ms` |
+| **All Projects (Desktop)** | **100** | **100** | **100** | **100** | `0.3 s` | `0.6 s` | `0` | `0 ms` |
+| **Case Study VETO-GC (Desktop)** | **100** | **100** | **100** | **100** | `0.3 s` | `0.6 s` | `0` | `0 ms` |
+
+- Zero failed Accessibility, Best Practices, or SEO audits on all four tested pages.
+
+---
+
+## 3. Complete Responsive & Zoom Audit Results
+
+Verified in headless Chrome with `body { overflow-x: visible }` (no global horizontal overflow masking):
+
+| Viewport / Mode | Homepage Horizontal Overflow | `/projects/` Horizontal Overflow | Result |
+| --- | :---: | :---: | :---: |
+| `320 × 568` (Small Mobile) | `0 px` | `0 px` | PASS |
+| `360 × 800` (Mobile) | `0 px` | `0 px` | PASS |
+| `375 × 812` (Mobile) | `0 px` | `0 px` | PASS |
+| `390 × 844` (Mobile) | `0 px` | `0 px` | PASS |
+| `430 × 932` (Large Mobile) | `0 px` | `0 px` | PASS |
+| `844 × 390` (Mobile Landscape) | `0 px` | `0 px` | PASS |
+| `768 × 1024` (Tablet Portrait) | `0 px` | `0 px` | PASS |
+| `820 × 1180` (Tablet Portrait) | `0 px` | `0 px` | PASS |
+| `1024 × 768` (Tablet Landscape) | `0 px` | `0 px` | PASS |
+| `1280 × 720` (Laptop) | `0 px` | `0 px` | PASS |
+| `1366 × 768` (Laptop) | `0 px` | `0 px` | PASS |
+| `1440 × 900` (Laptop) | `0 px` | `0 px` | PASS |
+| `1536 × 864` (Desktop) | `0 px` | `0 px` | PASS |
+| `1920 × 1080` (Full HD) | `0 px` | `0 px` | PASS |
+| `2560 × 1440` (QHD) | `0 px` | `0 px` | PASS |
+| `125%` Browser Zoom (`1152px` eff.) | `0 px` | — | PASS |
+| `150%` Browser Zoom (`960px` eff.) | `0 px` | — | PASS |
+| `200%` Browser Zoom (`720px` eff.) | `0 px` | — | PASS |
+
+---
+
+## 4. Functional, Gallery, i18n & Packaging Verification
+
+- **All 12 Case Studies Verified (`52 / 52` images loaded, `0` broken, `0` console errors, `0` failed requests):**
+  - `vogtis`, `veto-gc`, `awani-rachid`, `awani-wlad-lhaj`, `odoo-erp`, `madrasti`, `alami-jouets`, `la-famille-store`, `traiteur-al-akhawin`, `carivo`, `stoki`, `gestion-des-optiques`.
+- **Adaptive Gallery Verified:**
+  - Single-image projects (`CARIVO`, `Stoki`): centered `.is-single` showcase, swipe instructions removed, lightbox prev/next arrows hidden.
+  - Two-image projects (`VETO-GC`, `Odoo ERP`, `Gestion des Optiques`): balanced 2-column `.is-pair` layout, shimmer skeleton behind image (`z-index: 0`), eager loading for instant display, adjacent preloading in lightbox, keyboard focus trap & trigger focus restoration on close.
+- **EN / FR Translations Verified:**
+  - All descriptive tags, categories, status badges, ARIA labels (`Navigation principale`, `Galerie de captures`, `Télécharger le CV`, `Aller aux projets`), and natural singular/plural counters (`1 project displayed` / `12 projects displayed` / `1 projet affiché` / `12 projets affichés`) verified.
+- **Dark & Light Mode Verified:**
+  - Icon-only Sun/Moon toggle persists across all pages with pre-paint anti-flash script.
+- **Contact Form & CV Verified:**
+  - Client-side validation (name, email, message, `16px` input font size, `aria-invalid`) verified without transmitting live test emails; `Adham-Taha-CV.pdf` served with `200 OK` (`application/pdf`).
+- **Education CV Verification Note:**
+  - `Adham-Taha-CV.pdf` contains only the European Master's in Intelligent Applications and Big Data (2025 – Present) and Bachelor's Degree in Mobile and Web Development (2024 – 2025) at Institut CIEL – Tangier. TGI is not listed in the CV and was therefore not added.
+- **Extracted Hostinger ZIP Verified:**
+  - `Adham-Taha-Portfolio-Hostinger-Final.zip` extracted to an isolated directory and verified via local HTTP server & headless Chrome (`index.html` at ZIP root, `0` console errors, `0` broken resources).

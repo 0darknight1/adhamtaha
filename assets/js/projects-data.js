@@ -1,16 +1,61 @@
 'use strict';
 
-// Single source of truth for all 11 portfolio projects (6 Featured + 5 Additional).
+// Single source of truth for all 12 portfolio projects (6 Featured + 6 Additional).
 // Zero invented durations, metrics, testimonials, or unconfirmed achievements.
+const FR_TAG_MAP = {
+  'UI/UX Design': 'Design UI/UX',
+  'Responsive Web': 'Web Responsive',
+  'Responsive UI': 'Interface Responsive',
+  'PDF Export': 'Export PDF',
+  'PDF Exports': 'Exports PDF',
+  'Excel Export': 'Export Excel',
+  'Excel & PDF Exports': 'Exports Excel & PDF',
+  'PDF Generation': 'Génération de PDF',
+  'AI Assistant': 'Assistant IA',
+  'E-commerce UX': 'UX E-commerce',
+  'WhatsApp Workflow': 'Commande WhatsApp',
+  'WhatsApp Integration': 'Intégration WhatsApp',
+  'ERP Implementation': 'Implémentation ERP',
+  'Project Management': 'Gestion de projet',
+  'Purchasing': 'Achats',
+  'Sales': 'Ventes',
+  'Inventory': 'Gestion des stocks',
+  'HR': 'Ressources humaines',
+  'Educational ERP': 'ERP Éducatif',
+  'RBAC Architecture': 'Architecture RBAC',
+  'PDF & QR Design': 'Cartes PDF & QR',
+  'Multilingual (AR RTL / FR / EN)': 'Multilingue (AR RTL / FR / EN)',
+  'Multilingual (EN / FR / AR)': 'Multilingue (FR / EN / AR)',
+  'Retail & Wholesale': 'Détail & Gros',
+  'Order Tracking': 'Suivi de commande',
+  'Production Hosting': 'Hébergement Production',
+  'Local SEO (Schema.org)': 'SEO Local (Schema.org)',
+  'Business Software': 'Logiciel Métier',
+  'SQL Database': 'Base de données SQL',
+  'Web Application': 'Application Web',
+  'Role-Based Access': 'Accès par rôle',
+  'Inventory Management': 'Gestion des stocks',
+  'Stock Transfers': 'Transferts de stock',
+  'MVC Architecture': 'Architecture MVC',
+  'Optical Management': 'Gestion Optique',
+  'Patient Records': 'Dossiers Patients',
+  'Payment Tracking': 'Suivi des paiements'
+};
+
 window.PORTFOLIO_PROJECTS = {
+  formatTag(tag, lang) {
+    if (lang === 'fr' && FR_TAG_MAP[tag]) return FR_TAG_MAP[tag];
+    return tag;
+  },
+
   categories: [
-    { id: 'all', en: 'All Projects', fr: 'Tous les projets' },
-    { id: 'web', en: 'Web Applications', fr: 'Applications Web' },
+    { id: 'all', en: 'All Projects', fr: 'Tous' },
+    { id: 'web', en: 'Web Apps', fr: 'Applications Web' },
     { id: 'ecommerce', en: 'E-commerce', fr: 'E-commerce' },
-    { id: 'erp', en: 'ERP & Business Solutions', fr: 'ERP & Solutions Métier' },
-    { id: 'corporate', en: 'Corporate Websites', fr: 'Sites Corporate' },
-    { id: 'education', en: 'Educational Platforms', fr: 'Plateformes Éducatives' },
-    { id: 'desktop', en: 'Desktop Applications', fr: 'Applications Desktop' }
+    { id: 'erp', en: 'ERP & Business', fr: 'ERP & Métier' },
+    { id: 'corporate', en: 'Corporate', fr: 'Sites Vitrine' },
+    { id: 'education', en: 'Education', fr: 'Éducation' },
+    { id: 'desktop', en: 'Desktop', fr: 'Desktop' }
   ],
 
   items: [
@@ -21,16 +66,21 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'vogtis',
       num: '01',
       featured: true,
+      isConcept: false,
       title: 'VOGTIS',
       categories: ['corporate', 'web'],
-      categoryLabel: { en: 'Corporate Website', fr: 'Site Corporate' },
+      categoryLabel: { en: 'Corporate Website', fr: 'Site vitrine d’entreprise' },
       role: { en: 'Full-Stack Developer & UI Designer', fr: 'Développeur Full-Stack & Designer UI' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Corporate Showcase', fr: 'Site Vitrine Corporate' },
+      statusBadge: { en: 'Corporate Showcase', fr: 'Site vitrine d’entreprise' },
+      cardDesc: {
+        en: 'Corporate IT solutions website showcasing business software, ERP integration, and migrations with a clear inquiry path.',
+        fr: 'Site vitrine IT présentant les solutions logicielles, l’intégration ERP et les migrations avec un parcours de contact clair.'
+      },
       shortDesc: {
         en: 'Corporate IT solutions website presenting enterprise software, ERP integration, migrations, and a structured path from service discovery to client inquiry.',
-        fr: 'Site vitrine IT présentant les solutions logicielles, l’intégration ERP et les migrations, structuré pour guider les visiteurs vers la prise de contact.'
+        fr: 'Site vitrine d’entreprise IT présentant les solutions logicielles, l’intégration ERP et les migrations, structuré pour guider les visiteurs vers la prise de contact.'
       },
       overview: {
         en: 'VOGTIS was built around a clear commercial question: how can a visiting decision-maker quickly identify which IT service matches their operational needs? The website pairs a clean dark-blue corporate identity with structured service breakdowns, clear navigation, and fast static delivery on Hostinger.',
@@ -80,13 +130,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'veto-gc',
       num: '02',
       featured: true,
+      isConcept: true,
       title: 'VETO-GC',
       categories: ['erp', 'web'],
-      categoryLabel: { en: 'ERP & Business Applications', fr: 'ERP & Applications Métier' },
+      categoryLabel: { en: 'ERP & Business Apps', fr: 'ERP & Apps Métier' },
       role: { en: 'Full-Stack Software Developer', fr: 'Développeur Logiciel Full-Stack' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Production Case Study', fr: 'Étude de Cas Production' },
+      statusBadge: { en: 'Production Case Study', fr: 'Étude de cas en production' },
+      cardDesc: {
+        en: 'Multi-company ERP and equipment rental PWA with manager quote approvals, credit-note traceability, and PDF/Excel exports.',
+        fr: 'PWA ERP de facturation multi-sociétés et location d’équipements avec validation des devis, traçabilité des avoirs et exports PDF/Excel.'
+      },
       shortDesc: {
         en: 'Multi-company ERP, invoicing, and equipment rental PWA featuring manager quote approvals, isolated numbering, daily rental pricing, credit-note traceability, and PDF/Excel reporting.',
         fr: 'Application web (PWA) ERP de facturation multi-sociétés et location d’équipements avec validation des devis, traçabilité des avoirs, tarification journalière et exports PDF/Excel.'
@@ -139,13 +194,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'awani-rachid',
       num: '03',
       featured: true,
+      isConcept: false,
       title: 'Awani Rachid',
       categories: ['ecommerce', 'web'],
-      categoryLabel: { en: 'Intelligent E-commerce Platform', fr: 'Plateforme E-commerce Intelligente' },
+      categoryLabel: { en: 'Intelligent E-commerce', fr: 'E-commerce Intelligent' },
       role: { en: 'Full-Stack Developer', fr: 'Développeur Full-Stack' },
       duration: null,
       teamSize: null,
       statusBadge: { en: 'Full-Stack E-commerce', fr: 'E-commerce Full-Stack' },
+      cardDesc: {
+        en: 'Appliance e-commerce store built with ASP.NET Core, C#, and PostgreSQL featuring an AI shopping assistant and admin dashboard.',
+        fr: 'Boutique d’électroménager en ASP.NET Core, C# et PostgreSQL avec recherche intelligente, assistant d’achat IA et panneau admin.'
+      },
       shortDesc: {
         en: 'Kitchen and household appliance e-commerce platform built with ASP.NET Core, C#, PostgreSQL, and JavaScript, featuring intelligent search, an AI shopping assistant, and a back-office admin dashboard.',
         fr: 'Plateforme e-commerce d’électroménager développée avec ASP.NET Core, C#, PostgreSQL et JavaScript, dotée d’une recherche intelligente, d’un assistant d’achat IA et d’un tableau de bord admin.'
@@ -200,20 +260,25 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'awani-wlad-lhaj',
       num: '04',
       featured: true,
+      isConcept: false,
       title: 'Awani Wlad Lhaj',
       categories: ['ecommerce', 'web'],
       categoryLabel: { en: 'E-commerce Platform', fr: 'Plateforme E-commerce' },
       role: { en: 'Full-Stack Developer & UX Designer', fr: 'Développeur Full-Stack & Designer UX' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'E-commerce · WhatsApp UX', fr: 'E-commerce · Commande WhatsApp' },
+      statusBadge: { en: 'WhatsApp E-commerce', fr: 'Commande WhatsApp' },
+      cardDesc: {
+        en: 'Kitchen and household appliances e-commerce store with guest checkout, product variations, timed flash sales, and WhatsApp PDF orders.',
+        fr: 'Boutique e-commerce d’électroménager avec commande invité, variantes produits, ventes flash minutées et bons PDF pour WhatsApp.'
+      },
       shortDesc: {
-        en: 'Moroccan cookware e-commerce platform designed around zero-account guest checkout, product variations, timed flash sales with auto-expiration, and itemized PDF orders for WhatsApp.',
-        fr: 'Boutique e-commerce d’ustensiles et cuisine marocaine axée sur la commande invité sans compte, les variantes produits, les ventes flash à expiration automatique et les bons PDF pour WhatsApp.'
+        en: 'Kitchen and household appliances e-commerce platform designed around zero-account guest checkout, product variations, timed flash sales with auto-expiration, and itemized PDF orders for WhatsApp.',
+        fr: 'Plateforme e-commerce d’électroménager et d’équipements de cuisine axée sur la commande invité sans compte, les variantes produits, les ventes flash à expiration automatique et les bons PDF pour WhatsApp.'
       },
       overview: {
-        en: 'Awani Wlad Lhaj focuses on traditional Moroccan cookware, stainless steel pots, tagines, and household tableware. Its user experience is tailored to local purchasing habits: customers select product sizes and finishes without creating an account, benefit from timed flash sales that automatically revert on expiration, and generate an itemized PDF order ready to share over WhatsApp.',
-        fr: 'Awani Wlad Lhaj met en valeur les ustensiles de cuisine, tajines, marmites inox et arts de la table marocains. Le parcours répond aux usages locaux : choix des tailles et finitions sans inscription obligatoire, ventes flash minutées qui expirent automatiquement et génération d’un récapitulatif PDF détaillé prêt à partager sur WhatsApp.'
+        en: 'Awani Wlad Lhaj is an online store for kitchen and household appliances designed for direct, frictionless purchasing without an AI chat layer. Customers browse appliance categories, choose sizes and finishes without creating an account, take advantage of timed flash sales that automatically revert upon expiration, and generate an itemized PDF order ready to share over WhatsApp.',
+        fr: 'Awani Wlad Lhaj est une boutique en ligne d’électroménager et d’équipements de cuisine pensée pour un parcours d’achat direct et rapide (sans assistant IA). Les clients parcourent les catégories d’appareils, sélectionnent leurs variantes sans inscription obligatoire, profitent de ventes flash minutées à expiration automatique et génèrent un bon de commande PDF détaillé prêt à partager sur WhatsApp.'
       },
       requirements: [
         { en: 'Allow customers to place structured orders quickly without mandatory account registration', fr: 'Permettre aux clients de commander rapidement sans création de compte obligatoire' },
@@ -231,7 +296,7 @@ window.PORTFOLIO_PROJECTS = {
       responsibilities: [
         { en: 'Designed the guest checkout flow and WhatsApp-friendly itemized PDF order structure', fr: 'Conception du parcours de commande invité et du format de bon de commande PDF WhatsApp' },
         { en: 'Defined flash-sale timing rules and automatic price reversion logic on expiration', fr: 'Définition des règles d’expiration automatique des ventes flash et rétablissement des prix' },
-        { en: 'Crafted the Moroccan-inspired commercial UI and product/order administration screens', fr: 'Création de l’identité visuelle commerciale et des écrans d’administration produits/commandes' }
+        { en: 'Crafted the commercial storefront UI and product, promotion, and order administration screens', fr: 'Création de l’identité visuelle commerciale et des écrans d’administration produits, promotions et commandes' }
       ],
       challenges: [
         {
@@ -246,7 +311,7 @@ window.PORTFOLIO_PROJECTS = {
       technologies: ['E-commerce UX', 'JavaScript', 'HTML5', 'CSS3', 'PDF Generation', 'WhatsApp Workflow'],
       cover: lang => `assets/projects/awani-wlad-lhaj-${lang}.png`,
       screenshots: lang => [
-        { src: `assets/projects/awani-wlad-lhaj-${lang}.png`, caption: { en: 'Cookware Storefront & Live Flash Sale Countdown Ribbon', fr: 'Boutique cuisine & bandeau de vente flash en direct' }, kind: 'ui' },
+        { src: `assets/projects/awani-wlad-lhaj-${lang}.png`, caption: { en: 'Appliances Storefront & Live Flash Sale Countdown Ribbon', fr: 'Boutique électroménager & bandeau de vente flash en direct' }, kind: 'ui' },
         { src: 'assets/projects/awani-wlad-lhaj-checkout.png', caption: { en: 'Guest Checkout — WhatsApp Order Preview & Itemized PDF Generation', fr: 'Commande invité — Aperçu WhatsApp & génération du PDF détaillé' }, kind: 'ui' },
         { src: 'assets/projects/awani-wlad-lhaj-admin.png', caption: { en: 'Promotion & Flash Sale Scheduling Administration Panel', fr: 'Administration des ventes flash et programmation des durées' }, kind: 'ui' },
         { src: 'assets/projects/awani-wlad-lhaj-mobile.png', caption: { en: 'Mobile Storefront Interface (390px)', fr: 'Interface mobile de la boutique (390px)' }, kind: 'mobile' }
@@ -260,20 +325,25 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'odoo-erp',
       num: '05',
       featured: true,
+      isConcept: true,
       title: 'Odoo ERP',
       categories: ['erp'],
-      categoryLabel: { en: 'ERP Implementation & Project Management', fr: 'Implémentation ERP & Gestion de Projet' },
-      role: { en: 'Project Manager', fr: 'Chef de Projet' },
+      categoryLabel: { en: 'ERP & Project Management', fr: 'Implémentation ERP & Gestion de projet' },
+      role: { en: 'Project Manager', fr: 'Chef de projet' },
       duration: { en: 'Sep 2026 – Nov 2026 (Completed)', fr: 'Sept. 2026 – Nov. 2026 (Terminé)' },
       teamSize: { en: '4 people', fr: '4 personnes' },
       statusBadge: { en: 'Completed · Nov 2026', fr: 'Terminé · Nov. 2026' },
+      cardDesc: {
+        en: 'Led a 4-person team (Sep–Nov 2026) implementing Odoo ERP across Purchasing, Sales, Inventory, and HR for a timber retailer.',
+        fr: 'Pilotage d’une équipe de 4 personnes (Sept.–Nov. 2026) pour déployer Odoo ERP (Achats, Ventes, Stocks et RH) chez un négociant en bois.'
+      },
       shortDesc: {
         en: 'Led a four-person implementation team (September – November 2026) configuring Odoo ERP for a timber retailer across Purchasing, Sales, Inventory, and Human Resources.',
         fr: 'Pilotage d’une équipe de 4 personnes (Septembre – Novembre 2026) pour déployer Odoo ERP chez un négociant en bois : Achats, Ventes, Stocks et Ressources Humaines.'
       },
       overview: {
         en: 'Between September 2026 and November 2026, I served as Project Manager leading a four-person team to implement Odoo ERP for a timber retailer. The project concluded in November 2026 after aligning the client’s operational workflows across Purchasing, Sales, Inventory, and Human Resources inside one unified ERP platform.',
-        fr: 'De septembre 2026 à novembre 2026, j’ai assuré le rôle de Chef de Projet à la tête d’une équipe de quatre personnes pour l’implémentation d’Odoo ERP chez un négociant en bois. Le projet s’est achevé en novembre 2026 avec la mise en place cohérente des modules Achats, Ventes, Stocks et Ressources Humaines.'
+        fr: 'De septembre 2026 à novembre 2026, j’ai assuré le rôle de Chef de projet à la tête d’une équipe de quatre personnes pour l’implémentation d’Odoo ERP chez un négociant en bois. Le projet s’est achevé en novembre 2026 avec la mise en place cohérente des modules Achats, Ventes, Stocks et Ressources Humaines.'
       },
       requirements: [
         { en: 'Unify purchasing, commercial sales, wood inventory, and HR records inside a single ERP system', fr: 'Unifier les achats, les ventes, les stocks de bois et les ressources humaines dans un même ERP' },
@@ -289,7 +359,7 @@ window.PORTFOLIO_PROJECTS = {
         { en: 'Cross-department business workflow configuration connecting purchasing directly to inventory and sales', fr: 'Paramétrage des processus transverses reliant achats, stocks et ventes' }
       ],
       responsibilities: [
-        { en: 'Project Manager coordinating task allocation and milestones for a 4-person team (Sep – Nov 2026)', fr: 'Chef de Projet pilotant la répartition des tâches et les jalons d’une équipe de 4 personnes (Sept. – Nov. 2026)' },
+        { en: 'Project Manager coordinating task allocation and milestones for a 4-person team (Sep – Nov 2026)', fr: 'Chef de projet pilotant la répartition des tâches et les jalons d’une équipe de 4 personnes (Sept. – Nov. 2026)' },
         { en: 'Conducted client requirements analysis across purchasing, sales, inventory, and HR stakeholders', fr: 'Analyse des besoins métier auprès des équipes achats, ventes, stocks et RH' },
         { en: 'Supervised Odoo module configuration, end-to-end workflow testing, and final handover completed in November 2026', fr: 'Supervision du paramétrage Odoo, des tests de bout en bout et de la livraison finale en novembre 2026' }
       ],
@@ -318,13 +388,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'madrasti',
       num: '06',
       featured: true,
+      isConcept: true,
       title: 'MADRASTI',
       categories: ['education', 'erp', 'web'],
-      categoryLabel: { en: 'School Management Platform / Educational ERP', fr: 'Plateforme de Gestion Scolaire / ERP Éducatif' },
+      categoryLabel: { en: 'Educational ERP', fr: 'ERP Éducatif' },
       role: { en: 'Product Architect & Full-Stack Developer', fr: 'Architecte Produit & Développeur Full-Stack' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Concept & Work in Progress', fr: 'Concept & Projet en Cours' },
+      statusBadge: { en: 'Concept · In Progress', fr: 'Concept · En cours' },
+      cardDesc: {
+        en: 'Moroccan school ERP concept uniting Administration, Teachers, Students, and Parents with /20 grades, timetables, and QR student cards.',
+        fr: 'Concept d’ERP scolaire marocain réunissant Administration, Enseignants, Élèves et Parents : notes (/20), emplois du temps et cartes QR.'
+      },
       shortDesc: {
         en: 'School management ERP concept adapted to Moroccan educational institutions, uniting Administration, Teachers, Students, and Parents with grading (/20), timetables, attendance, and QR student cards.',
         fr: 'Concept d’ERP de gestion scolaire adapté aux établissements marocains, réunissant Administration, Enseignants, Élèves et Parents : notes (/20), emplois du temps, absences et cartes scolaires QR.'
@@ -381,13 +456,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'alami-jouets',
       num: '07',
       featured: false,
+      isConcept: false,
       title: 'Alami Jouets',
       categories: ['ecommerce', 'web'],
-      categoryLabel: { en: 'Multilingual E-commerce (AR / FR / EN)', fr: 'E-commerce Multilingue (AR / FR / EN)' },
+      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue' },
       role: { en: 'Freelance Full-Stack Developer', fr: 'Développeur Full-Stack Freelance' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Retail & Wholesale E-commerce', fr: 'E-commerce Détail & Gros' },
+      statusBadge: { en: 'Retail & Wholesale', fr: 'Détail & Gros' },
+      cardDesc: {
+        en: 'Trilingual (Arabic RTL, French, English) Moroccan toy store supporting retail, wholesale ordering, and cash-on-delivery.',
+        fr: 'Boutique marocaine de jouets trilingue (Arabe RTL, Français, Anglais) avec vente au détail, espace grossistes et paiement à la livraison.'
+      },
       shortDesc: {
         en: 'Trilingual (Arabic RTL, French, English) Moroccan toy store offering retail and wholesale ordering, featured toy carousels, category filters, MAD pricing, and cash-on-delivery checkout.',
         fr: 'Boutique marocaine de jouets trilingue (Arabe RTL, Français, Anglais) proposant vente au détail et espace grossistes, carrousel de sélection, filtres par catégorie, prix en MAD et paiement à la livraison.'
@@ -440,13 +520,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'la-famille-store',
       num: '08',
       featured: false,
+      isConcept: false,
       title: 'La Famille Store',
       categories: ['ecommerce', 'web'],
-      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue (EN / FR / AR)' },
+      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue' },
       role: { en: 'Freelance Full-Stack Developer', fr: 'Développeur Full-Stack Freelance' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Live E-commerce Store', fr: 'Boutique E-commerce en Ligne' },
+      statusBadge: { en: 'Live Storefront', fr: 'Boutique en ligne' },
+      cardDesc: {
+        en: 'Trilingual skincare, baby, and wellness storefront with curated category browsing, MAD pricing, and customer order tracking.',
+        fr: 'Boutique trilingue de soins, puériculture et bien-être avec navigation par catégories, tarifs en MAD et suivi de commande.'
+      },
       shortDesc: {
         en: 'Trilingual (English, French, Arabic) online retail storefront for skincare, hair care, baby & kids, and wellness essentials with MAD pricing, curated category browsing, and order tracking.',
         fr: 'Boutique e-commerce trilingue (Français, Anglais, Arabe) dédiée aux soins de la peau, cheveux, bébé/enfants et bien-être avec prix en MAD, catégories curatées et suivi de commande.'
@@ -498,13 +583,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'traiteur-al-akhawin',
       num: '09',
       featured: false,
+      isConcept: false,
       title: 'Traiteur Al Akhawin Ziadi',
       categories: ['corporate', 'web'],
-      categoryLabel: { en: 'Corporate Website', fr: 'Site Vitrine Premium' },
+      categoryLabel: { en: 'Corporate Website', fr: 'Site vitrine d’entreprise' },
       role: { en: 'Freelance Web Developer', fr: 'Développeur Web Freelance' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Event Catering Showcase', fr: 'Site Vitrine Traiteur' },
+      statusBadge: { en: 'Event Catering Site', fr: 'Site vitrine traiteur' },
+      cardDesc: {
+        en: 'Luxury Moroccan event catering website in Tangier with LocalBusiness SEO, event quote forms, and direct WhatsApp booking.',
+        fr: 'Site vitrine haut de gamme pour un traiteur marocain à Tanger avec SEO local, devis événementiel et réservation WhatsApp.'
+      },
       shortDesc: {
         en: 'Luxury Moroccan event catering showcase website in Tangier featuring weddings, engagements, receptions, gourmet buffets, LocalBusiness SEO, and direct WhatsApp & quote booking.',
         fr: 'Site vitrine haut de gamme pour un traiteur marocain à Tanger (mariages, fiançailles, réceptions, buffets de luxe) avec SEO LocalBusiness et demande de devis / WhatsApp direct.'
@@ -558,13 +648,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'carivo',
       num: '10',
       featured: false,
+      isConcept: true,
       title: 'CARIVO',
       categories: ['erp', 'web'],
-      categoryLabel: { en: 'Business Management Application', fr: 'Application de Gestion Métier' },
+      categoryLabel: { en: 'Business Management App', fr: 'Application de gestion métier' },
       role: { en: 'Full-Stack Developer', fr: 'Développeur Full-Stack' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Fleet & Rental App', fr: 'Gestion Location Véhicules' },
+      statusBadge: { en: 'Fleet & Rental App', fr: 'Location de véhicules' },
+      cardDesc: {
+        en: 'Car rental management application centralizing fleet availability, client bookings, rental contracts, and status tracking.',
+        fr: 'Application de location de véhicules centralisant la disponibilité de la flotte, les réservations et les contrats clients.'
+      },
       shortDesc: {
         en: 'Car rental management application centralizing fleet availability, client bookings, rental contracts, and operational follow-up.',
         fr: 'Application de gestion de location de véhicules centralisant la disponibilité de la flotte, les réservations clients, les contrats et le suivi opérationnel.'
@@ -607,13 +702,18 @@ window.PORTFOLIO_PROJECTS = {
       slug: 'stoki',
       num: '11',
       featured: false,
+      isConcept: true,
       title: 'Stoki',
       categories: ['erp', 'desktop'],
-      categoryLabel: { en: 'Inventory & Desktop Business Software', fr: 'Gestion de Stock & Logiciel Métier' },
+      categoryLabel: { en: 'Desktop Inventory Software', fr: 'Logiciel Desktop de Stock' },
       role: { en: 'Software Developer', fr: 'Développeur Logiciel' },
       duration: null,
       teamSize: null,
       statusBadge: { en: 'Inventory & Transfers', fr: 'Inventaire & Transferts' },
+      cardDesc: {
+        en: 'Daily inventory counting and inter-warehouse stock transfer software with movement traceability and PDF/Excel ledgers.',
+        fr: 'Logiciel d’inventaire quotidien et de transferts de stock entre dépôts avec traçabilité complète et exports PDF/Excel.'
+      },
       shortDesc: {
         en: 'Daily inventory control and inter-warehouse stock transfer software built for fast counting, stock movement traceability, and structured reporting.',
         fr: 'Logiciel d’inventaire quotidien et de transferts de stock entre dépôts conçu pour des comptages rapides, la traçabilité des mouvements et le reporting structuré.'
@@ -646,6 +746,69 @@ window.PORTFOLIO_PROJECTS = {
       cover: () => 'assets/projects/stoki.png',
       screenshots: () => [
         { src: 'assets/projects/stoki.png', caption: { en: 'Stoki Daily Inventory & Inter-Depot Transfers Console (Illustrative Concept Mockup)', fr: 'Console d’inventaire quotidien & transferts Stoki (Maquette illustrative)' }, kind: 'mockup' }
+      ]
+    },
+
+    // =========================================================================
+    // 12 — GESTION DES OPTIQUES (Verified Local PHP MVC Project: OptiqueWebApp)
+    // =========================================================================
+    {
+      slug: 'gestion-des-optiques',
+      num: '12',
+      featured: false,
+      isConcept: true,
+      title: 'Gestion des Optiques',
+      categories: ['erp', 'web'],
+      categoryLabel: { en: 'Optical Clinic Web App', fr: 'Application Web Optique' },
+      role: { en: 'Full-Stack PHP Developer', fr: 'Développeur Full-Stack PHP' },
+      duration: null,
+      teamSize: null,
+      statusBadge: { en: 'PHP MVC Web App', fr: 'Application PHP MVC' },
+      cardDesc: {
+        en: 'PHP MVC & MySQL management system for optical practices covering patient dossiers, consultations, payments, and frame/lens stock.',
+        fr: 'Application PHP MVC & MySQL pour cabinets d’optique : dossiers patients, consultations, suivi des paiements et gestion du stock.'
+      },
+      shortDesc: {
+        en: 'Structured PHP MVC and MySQL web application built for optical practices, uniting patient records, optical consultations, payment balances, and frame/lens inventory with role-based authentication.',
+        fr: 'Application web structurée en PHP MVC et MySQL conçue pour les cabinets d’optique, réunissant dossiers patients, consultations optiques, suivi des paiements et gestion du stock de montures et verres.'
+      },
+      overview: {
+        en: 'Gestion des Optiques is a custom PHP MVC web application backed by MySQL designed to streamline daily operations in an optical practice. Organized into clear Controllers, Models, and role-dedicated Views (Assistant & Administrator), it centralizes patient files, client records, optical consultation measurements, deposits/balances, and frame & lens stock tracking.',
+        fr: 'Gestion des Optiques est une application web sur mesure en architecture PHP MVC avec base MySQL conçue pour structurer le quotidien d’un cabinet d’optique. Organisée en contrôleurs, modèles et vues par rôle (Assistante & Administrateur), elle centralise les dossiers patients, les clients, les consultations optiques, les encaissements/reliquats et le suivi du stock de montures et verres.'
+      },
+      requirements: [
+        { en: 'Centralize patient dossiers, client information, and historical optical prescriptions cleanly', fr: 'Centraliser les dossiers patients, fiches clients et historiques de prescriptions optiques' },
+        { en: 'Track partial deposits, settled payments, and remaining balances for every optical order', fr: 'Suivre les acomptes, paiements soldés et reliquats pour chaque commande optique' },
+        { en: 'Maintain real-time visibility over optical frames, lenses, and accessories inventory', fr: 'Assurer un suivi clair du stock de montures, verres correcteurs et accessoires' },
+        { en: 'Separate staff access cleanly through session-based authentication and role-specific workspaces', fr: 'Cloisonner les accès grâce à une authentification par session et des espaces dédiés par rôle' }
+      ],
+      functionalities: [
+        { en: 'Session-based authentication portal routing staff into dedicated Assistant and Admin workspaces', fr: 'Portail de connexion par session orientant l’équipe vers les espaces Assistante et Administrateur' },
+        { en: 'Patient and client directory (PatientController & Model) with full consultation history', fr: 'Gestion des dossiers patients et clients (PatientController & Model) avec historique complet' },
+        { en: 'Optical consultations module (ConsultationController) recording OD/OG visual measurements', fr: 'Module de consultations optiques (ConsultationController) enregistrant les mesures OD/OG' },
+        { en: 'Payment management (PaiementController) tracking deposits, payments, and pending balances', fr: 'Suivi des paiements (PaiementController) gérant acomptes, règlements et soldes restants' },
+        { en: 'Dedicated optical stock view monitoring available frames, lenses, and stock quantities', fr: 'Vue stock dédiée au suivi des montures, verres et disponibilités en magasin' }
+      ],
+      responsibilities: [
+        { en: 'Structured the custom PHP MVC architecture (Controllers, Models, Views, and Database connection layer)', fr: 'Structuration de l’architecture PHP MVC (Contrôleurs, Modèles, Vues et couche d’accès MySQL)' },
+        { en: 'Designed the relational MySQL tables linking patients, consultations, payments, and optical inventory', fr: 'Conception du schéma relationnel MySQL reliant patients, consultations, paiements et stock' },
+        { en: 'Developed the authentication screen, assistant sidebar navigation, and operational CRUD interfaces', fr: 'Développement de l’écran de connexion, de la navigation assistante et des écrans CRUD métier' }
+      ],
+      challenges: [
+        {
+          challenge: { en: 'Keeping patient consultations, payment installments, and frame stock consistent in a custom PHP codebase', fr: 'Maintenir la cohérence entre consultations, acomptes et stock dans une base PHP sur mesure' },
+          solution: { en: 'Separated business logic into dedicated MVC Controllers and Models (Patient, Consultation, Paiement) sharing a centralized database connection.', fr: 'Découpage propre en contrôleurs et modèles MVC dédiés (Patient, Consultation, Paiement) reposant sur une connexion MySQL centralisée.' }
+        },
+        {
+          challenge: { en: 'Protecting sensitive medical and payment information from unauthorized views', fr: 'Protéger la confidentialité des dossiers patients et données financières' },
+          solution: { en: 'Enforced server-side PHP session checks on every view and isolated administrative functions from daily assistant screens.', fr: 'Vérification systématique des sessions PHP côté serveur et séparation entre écrans d’administration et espace assistante.' }
+        }
+      ],
+      technologies: ['PHP', 'MySQL', 'MVC Architecture', 'HTML5', 'CSS3', 'Patient Records', 'Payment Tracking'],
+      cover: () => 'assets/projects/gestion-optiques-dashboard.png',
+      screenshots: () => [
+        { src: 'assets/projects/gestion-optiques-dashboard.png', caption: { en: 'Assistant Operational Workspace — Patients, Consultations, Payments & Stock (Illustrative Concept Mockup)', fr: 'Espace Assistante — Dossiers patients, consultations, paiements & stock (Maquette illustrative)' }, kind: 'mockup' },
+        { src: 'assets/projects/gestion-optiques-login.png', caption: { en: 'Staff Authentication Portal — OptiqueWebApp Login Screen', fr: 'Portail d’authentification — Écran de connexion OptiqueWebApp' }, kind: 'ui' }
       ]
     }
   ]

@@ -1,75 +1,74 @@
-# Adham Taha — Personal Portfolio & Project Case Studies
+# Adham Taha — Personal Portfolio (Hostinger Production Build)
 
-A lightweight, Hostinger-ready personal developer portfolio for **Adham Taha** (Full-Stack Developer | ERP & Business Applications — Tangier, Morocco), presenting projects through a dedicated `/projects/` archive and individual static case-study pages with interactive fullscreen screenshot galleries.
+Modern, lightweight, bilingual (English / French) software engineering portfolio for **Adham Taha** — Full-Stack Developer specializing in ERP & Business Applications (Tangier, Morocco).
 
----
+Live domain: `https://adhamtaha.com/`
 
-## 1. Project Architecture
+## Architecture
+
+Pure static HTML5, CSS3, and ES6+ JavaScript — zero Node.js, database, PHP, or external API requirements on Hostinger shared hosting.
 
 ```text
-public_html/ (Root of Adham-Taha-Portfolio-Hostinger-Final.zip)
-├── index.html                        # Homepage (Hero, About, Experience, 6 Featured Projects, Skills, Education, Contact)
-├── style.css                         # Dark/Light portfolio design system & responsive layout
-├── app.js                            # Homepage logic, bilingual EN/FR, timeline, skills, Web3Forms validation
-├── orbit.js                          # Interactive 3D triangulated sphere & orbital animation
-├── Adham-Taha-CV.pdf                 # Authoritative downloadable CV
-├── favicon.ico                       # Multi-browser favicon
-├── robots.txt                        # Search engine indexing rules
+/ (Hostinger public_html root)
+├── index.html                  # Main homepage (Hero + 3D sphere, About, Experience, 6 Featured Projects, Skills, Education, Contact)
+├── style.css                   # Global design tokens (Dark/Light >= 4.5:1 WCAG AA), typography, responsive grid
+├── app.js                      # Homepage data, SVG brand icons, EN/FR i18n, Dark/Light theme, contact form validation
+├── orbit.js                    # Optimized 3D triangulated sphere (cached glow sprites, visibility/viewport pause, low-power fallback)
+├── Adham-Taha-CV.pdf           # Downloadable authoritative CV
+├── favicon.ico
+├── robots.txt                  # Crawl rules + sitemap reference
+├── sitemap.xml                 # Canonical URLs for /, /projects/, and all 12 project case studies
 ├── assets/
-│   ├── at.svg                        # Personal AT logo mark
-│   ├── inter.woff2                   # Local Inter font
-│   ├── inter-license.txt             # Inter license
-│   ├── fonts/space-grotesk.woff2     # Local Space Grotesk display font
-│   ├── css/projects.css              # Dedicated styles for Projects listing, case studies & lightbox
+│   ├── at.svg                  # Personal brand mark
+│   ├── inter.woff2             # Self-hosted Inter font
+│   ├── fonts/
+│   │   └── space-grotesk.woff2 # Self-hosted Space Grotesk font
+│   ├── css/
+│   │   └── projects.css        # Listing grid, filters, case study pages, adaptive gallery, lightbox
 │   ├── js/
-│   │   ├── projects-data.js          # Single source of truth for all 11 projects (EN & FR)
-│   │   └── projects-app.js           # Listing filters, scroll/category restoration, case-study renderer & lightbox
-│   └── projects/                     # Optimized desktop, mobile & concept screenshots
+│   │   ├── projects-data.js    # Single source of truth for all 12 projects + EN/FR tag translations
+│   │   └── projects-app.js     # Listing filters, scroll/filter state restore, case study renderer, accessible lightbox
+│   └── projects/               # Optimized WebP screenshots + original PNG/JPG fallbacks
 └── projects/
-    ├── index.html                    # Dedicated Projects listing page (11 projects, 7 category filters)
-    ├── vogtis/index.html             # 01 — VOGTIS (Corporate Website)
-    ├── veto-gc/index.html            # 02 — VETO-GC (ERP & Business Applications)
-    ├── awani-rachid/index.html       # 03 — Awani Rachid (Intelligent E-commerce Platform)
-    ├── awani-wlad-lhaj/index.html    # 04 — Awani Wlad Lhaj (E-commerce Platform)
-    ├── odoo-erp/index.html           # 05 — Odoo ERP (ERP Implementation & Project Management)
-    ├── madrasti/index.html           # 06 — MADRASTI (School Management Platform — Concept/WIP)
-    ├── alami-jouets/index.html       # 07 — Alami Jouets
-    ├── la-famille-store/index.html   # 08 — La Famille Store
-    ├── traiteur-al-akhawin/index.html# 09 — Traiteur Al Akhawin
-    ├── carivo/index.html             # 10 — CARIVO
-    └── stoki/index.html              # 11 — Stoki
+    ├── index.html              # Complete 12-project filterable archive
+    ├── vogtis/index.html
+    ├── veto-gc/index.html
+    ├── awani-rachid/index.html
+    ├── awani-wlad-lhaj/index.html
+    ├── odoo-erp/index.html
+    ├── madrasti/index.html
+    ├── alami-jouets/index.html
+    ├── la-famille-store/index.html
+    ├── traiteur-al-akhawin/index.html
+    ├── carivo/index.html
+    ├── stoki/index.html
+    └── gestion-des-optiques/index.html
 ```
 
-### Backups Stored Outside Production
-- Original pre-update site backup: `C:\xampp\htdocs\Adham-Taha-Portfolio-Demos-Hostinger-BACKUP`
-- Previous interactive mini-project demos archive: `C:\xampp\htdocs\Adham-Taha-Portfolio-Demos-Archive-BACKUP`
+## Run Locally
 
----
+Serve the root folder over any static HTTP server (do not open via `file://`):
 
-## 2. How to Run Locally
+```bash
+# Python
+python -m http.server 8080
 
-```powershell
-php -S 127.0.0.1:8080 -t C:\xampp\htdocs\Adham-Taha-Portfolio-Demos-Hostinger
+# Or PHP built-in server
+php -S 127.0.0.1:8080
 ```
-Open `http://127.0.0.1:8080` in your browser (or via XAMPP Apache at `http://localhost/Adham-Taha-Portfolio-Demos-Hostinger/`).
 
----
+Then visit `http://127.0.0.1:8080/`.
 
-## 3. How to Modify Content & Add Projects
+## How to Customize
 
-- **Personal Info & Contact**: Update `index.html` (including the `Person` JSON-LD block) and `app.js`.
-- **Add or Edit a Project**:
-  1. Edit or append an entry inside `window.PORTFOLIO_PROJECTS.items` in `assets/js/projects-data.js`.
-  2. Add screenshots to `assets/projects/`.
-  3. Create `projects/<your-slug>/index.html` copying any existing project page and setting `data-slug="<your-slug>"`.
-- **Replace CV**: Overwrite `Adham-Taha-CV.pdf` at the project root using the same filename.
+- **Personal information & links:** Edit `index.html` and `app.js` (About, Experience, Skills, Education).
+- **Replace CV:** Overwrite `Adham-Taha-CV.pdf` at the project root keeping the same filename.
+- **Add or edit a project:** Update `assets/js/projects-data.js` (single source of truth for homepage featured cards, `/projects/` listing, category counts, and case studies), add optimized `.webp` + `.png`/`.jpg` assets to `assets/projects/`, create `/projects/<slug>/index.html`, and add its canonical URL to `sitemap.xml`.
+- **Contact form:** Configured with Web3Forms (`app.js`) with client-side validation, spam honeypot (`botcheck`), loading/error states, and duplicate-submit protection.
 
----
+## Deploy on Hostinger
 
-## 4. How to Deploy on Hostinger (`public_html`)
-
-1. Open **Hostinger hPanel → Files → File Manager → `public_html`**.
-2. Upload **`Adham-Taha-Portfolio-Hostinger-Final.zip`** directly inside `public_html`.
-3. Extract it into `.` (`index.html` sits directly at the root of the ZIP — no nested `public_html` folder).
-4. Delete the uploaded `.zip` file from `public_html`.
-5. No database, Node.js, PHP backend, or `.htaccess` rewrite configuration is required; every project URL (`/projects/`, `/projects/veto-gc/`, etc.) maps cleanly to a static `index.html`.
+1. Open Hostinger **hPanel → File Manager → `public_html`**.
+2. Upload **`Adham-Taha-Portfolio-Hostinger-Final.zip`**.
+3. Extract directly inside `public_html` (`index.html` is already at the ZIP root — no extra nested folder).
+4. Note: If your Hostinger site is connected to GitHub auto-deploy (`0darknight1/adhamtaha`), pushing to `main` automatically publishes updates.
