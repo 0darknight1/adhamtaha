@@ -245,11 +245,11 @@ window.PORTFOLIO_PROJECTS = {
       technologies: ['ASP.NET Core', 'C#', 'PostgreSQL', 'JavaScript', 'HTML5', 'CSS3', 'AI Assistant'],
       cover: lang => `assets/projects/awani-rachid-${lang}.png`,
       screenshots: lang => [
-        { src: `assets/projects/awani-rachid-${lang}.png`, caption: { en: 'Storefront Homepage & Kitchen Lifestyle Presentation', fr: 'Page d’accueil de la boutique & mise en avant produits' }, kind: 'ui' },
-        { src: 'assets/projects/awani-rachid-catalog.png', caption: { en: 'Product Catalog, Category Filters & Price Range Controls', fr: 'Catalogue produits, filtres par catégorie et budget' }, kind: 'ui' },
-        { src: 'assets/projects/awani-rachid-assistant.png', caption: { en: 'Intelligent Shopping Assistant Recommendations View', fr: 'Interface de l’assistant d’achat intelligent' }, kind: 'ui' },
-        { src: 'assets/projects/awani-rachid-admin.png', caption: { en: 'Administration Dashboard — Analytics, Products & Categories', fr: 'Tableau de bord d’administration — Analytique, Produits & Catégories' }, kind: 'ui' },
-        { src: 'assets/projects/awani-rachid-mobile.png', caption: { en: 'Mobile Storefront Interface (390px)', fr: 'Interface mobile de la boutique (390px)' }, kind: 'mobile' }
+        { src: `assets/projects/awani-rachid-${lang}.png`, caption: { en: 'Storefront Homepage — Featured Appliance Spotlight & Retail/Wholesale Pricing (MAD)', fr: 'Page d’accueil — Produit vedette & tarification gros et détail (MAD)' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-collections.png', caption: { en: 'Appliance Collections — Cooking, Coffee, Refrigeration, Laundry & HVAC', fr: 'Univers produits — Cuisine, Café, Froid, Lavage & Climatisation' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-catalog.png', caption: { en: 'Product Catalog Grid — Wholesale Tiers, Compare, Favorites & Cart Controls', fr: 'Grille catalogue — Tarifs gros, Comparer, Favoris & Ajout au panier' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-assistant.png', caption: { en: 'Conseiller AWANI RACHID — AI Shopping Assistant (FR / AR / Darija)', fr: 'Conseiller AWANI RACHID — Assistant d’achat IA (FR / AR / Darija)' }, kind: 'ui' },
+        { src: 'assets/projects/awani-rachid-mobile.png', caption: { en: 'Responsive Mobile Storefront Interface (390px)', fr: 'Interface mobile de la boutique (390px)' }, kind: 'mobile' }
       ]
     },
 
@@ -261,7 +261,7 @@ window.PORTFOLIO_PROJECTS = {
       num: '04',
       featured: true,
       isConcept: false,
-      title: 'Awani Wlad Lhaj',
+      title: 'Electro Wlad Lhaj',
       categories: ['ecommerce', 'web'],
       categoryLabel: { en: 'E-commerce Platform', fr: 'Plateforme E-commerce' },
       role: { en: 'Full-Stack Developer & UX Designer', fr: 'Développeur Full-Stack & Designer UX' },
@@ -269,16 +269,16 @@ window.PORTFOLIO_PROJECTS = {
       teamSize: null,
       statusBadge: { en: 'WhatsApp E-commerce', fr: 'Commande WhatsApp' },
       cardDesc: {
-        en: 'Kitchen and household appliances e-commerce store with guest checkout, product variations, timed flash sales, and WhatsApp PDF orders.',
-        fr: 'Boutique e-commerce d’électroménager avec commande invité, variantes produits, ventes flash minutées et bons PDF pour WhatsApp.'
+        en: 'Kitchen and household appliances e-commerce store (retail & wholesale) with guest checkout, flash sales, and WhatsApp PDF orders.',
+        fr: 'Boutique d’électroménager (gros & détail) avec commande invité sans compte, ventes flash minutées et bons PDF WhatsApp.'
       },
       shortDesc: {
-        en: 'Kitchen and household appliances e-commerce platform designed around zero-account guest checkout, product variations, timed flash sales with auto-expiration, and itemized PDF orders for WhatsApp.',
-        fr: 'Plateforme e-commerce d’électroménager et d’équipements de cuisine axée sur la commande invité sans compte, les variantes produits, les ventes flash à expiration automatique et les bons PDF pour WhatsApp.'
+        en: 'Kitchen and household appliances e-commerce platform (retail & wholesale) designed around zero-account guest checkout, product variations, timed flash sales with auto-expiration, and itemized PDF orders for WhatsApp.',
+        fr: 'Plateforme e-commerce d’électroménager (vente en gros et au détail) axée sur la commande invité sans compte, les variantes produits, les ventes flash à expiration automatique et les bons PDF pour WhatsApp.'
       },
       overview: {
-        en: 'Awani Wlad Lhaj is an online store for kitchen and household appliances designed for direct, frictionless purchasing without an AI chat layer. Customers browse appliance categories, choose sizes and finishes without creating an account, take advantage of timed flash sales that automatically revert upon expiration, and generate an itemized PDF order ready to share over WhatsApp.',
-        fr: 'Awani Wlad Lhaj est une boutique en ligne d’électroménager et d’équipements de cuisine pensée pour un parcours d’achat direct et rapide (sans assistant IA). Les clients parcourent les catégories d’appareils, sélectionnent leurs variantes sans inscription obligatoire, profitent de ventes flash minutées à expiration automatique et génèrent un bon de commande PDF détaillé prêt à partager sur WhatsApp.'
+        en: 'Electro Wlad Lhaj is an online retail and wholesale store for kitchen and household appliances designed for direct, frictionless purchasing. Customers browse appliance categories and brands, order without creating an account, benefit from timed flash sales and traceable warranty follow-up, and generate an itemized PDF order ready to confirm over WhatsApp.',
+        fr: 'Electro Wlad Lhaj est une boutique en ligne d’électroménager (gros et détail) pensée pour un parcours d’achat direct et rapide. Les clients parcourent les catégories et grandes marques, commandent sans inscription obligatoire, profitent de ventes flash minutées ainsi que d’un suivi garantie/SAV et génèrent un bon de commande PDF détaillé pour confirmation sur WhatsApp.'
       },
       requirements: [
         { en: 'Allow customers to place structured orders quickly without mandatory account registration', fr: 'Permettre aux clients de commander rapidement sans création de compte obligatoire' },
@@ -311,10 +311,11 @@ window.PORTFOLIO_PROJECTS = {
       technologies: ['E-commerce UX', 'JavaScript', 'HTML5', 'CSS3', 'PDF Generation', 'WhatsApp Workflow'],
       cover: lang => `assets/projects/awani-wlad-lhaj-${lang}.png`,
       screenshots: lang => [
-        { src: `assets/projects/awani-wlad-lhaj-${lang}.png`, caption: { en: 'Appliances Storefront & Live Flash Sale Countdown Ribbon', fr: 'Boutique électroménager & bandeau de vente flash en direct' }, kind: 'ui' },
-        { src: 'assets/projects/awani-wlad-lhaj-checkout.png', caption: { en: 'Guest Checkout — WhatsApp Order Preview & Itemized PDF Generation', fr: 'Commande invité — Aperçu WhatsApp & génération du PDF détaillé' }, kind: 'ui' },
-        { src: 'assets/projects/awani-wlad-lhaj-admin.png', caption: { en: 'Promotion & Flash Sale Scheduling Administration Panel', fr: 'Administration des ventes flash et programmation des durées' }, kind: 'ui' },
-        { src: 'assets/projects/awani-wlad-lhaj-mobile.png', caption: { en: 'Mobile Storefront Interface (390px)', fr: 'Interface mobile de la boutique (390px)' }, kind: 'mobile' }
+        { src: `assets/projects/awani-wlad-lhaj-${lang}.png`, caption: { en: 'Electro Wlad Lhaj Storefront Hero — Retail & Wholesale Appliances (MAD)', fr: 'Page d’accueil Electro Wlad Lhaj — Électroménager gros & détail (MAD)' }, kind: 'ui' },
+        { src: 'assets/projects/awani-wlad-lhaj-catalog.png', caption: { en: 'Full Appliance Catalog — Category, Brand, Price Range & Stock Filters', fr: 'Catalogue complet — Filtres par catégorie, marque, budget et stock' }, kind: 'ui' },
+        { src: 'assets/projects/awani-wlad-lhaj-categories.png', caption: { en: 'Guest Checkout, Traceable Warranty/SAV, WhatsApp PDF Orders & Categories', fr: 'Commande invité, Garantie & SAV traçables, Confirmation WhatsApp PDF & Catégories' }, kind: 'ui' },
+        { src: 'assets/projects/awani-wlad-lhaj-store.png', caption: { en: 'Appliance Brands Catalog & Physical Showroom Showcase (Casablanca)', fr: 'Grandes marques du catalogue & présentation du magasin physique (Casablanca)' }, kind: 'ui' },
+        { src: 'assets/projects/awani-wlad-lhaj-mobile.png', caption: { en: 'Responsive Mobile Storefront Interface (390px)', fr: 'Interface mobile de la boutique (390px)' }, kind: 'mobile' }
       ]
     },
 
