@@ -432,43 +432,52 @@ window.PORTFOLIO_PROJECTS = {
       featured: false,
       title: 'La Famille Store',
       categories: ['ecommerce', 'web'],
-      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue' },
+      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue (EN / FR / AR)' },
       role: { en: 'Freelance Full-Stack Developer', fr: 'Développeur Full-Stack Freelance' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Client E-commerce Project', fr: 'Projet E-commerce Client' },
+      statusBadge: { en: 'Live E-commerce Store', fr: 'Boutique E-commerce en Ligne' },
       shortDesc: {
-        en: 'Multilingual family retail online store offering clean multi-department browsing, mobile-first shopping flows, and back-office product and order tracking.',
-        fr: 'Boutique en ligne multilingue dédiée aux articles familiaux, alliant navigation multi-rayons claire, expérience mobile fluide et gestion back-office des commandes.'
+        en: 'Trilingual (English, French, Arabic) online retail storefront for skincare, hair care, baby & kids, and wellness essentials with MAD pricing, curated category browsing, and order tracking.',
+        fr: 'Boutique e-commerce trilingue (Français, Anglais, Arabe) dédiée aux soins de la peau, cheveux, bébé/enfants et bien-être avec prix en MAD, catégories curatées et suivi de commande.'
       },
       overview: {
-        en: 'La Famille Store was built as a versatile multilingual retail storefront covering everyday family products. The platform emphasizes fast product discovery, clear pricing, responsive mobile usability, and reliable production hosting.',
-        fr: 'La Famille Store a été développée comme boutique multilingue polyvalente dédiée aux essentiels de la famille, avec un accent fort sur la rapidité de navigation, la lisibilité sur mobile et la fiabilité en production.'
+        en: 'La Famille Store is a modern trilingual (Arabic, French, English) e-commerce platform presenting everyday family, skincare, hair care, baby & kids, and wellness products in Moroccan Dirhams (MAD). It combines a vibrant conversion-focused hero with featured product spotlights, colorful curated category collections, responsive mobile navigation, and built-in customer order tracking.',
+        fr: 'La Famille Store est une plateforme e-commerce trilingue (Arabe, Français, Anglais) dédiée aux soins de la peau, cheveux, puériculture et bien-être familial en dirhams marocains (MAD). Elle combine un hero moderne avec produit vedette, une navigation par catégories colorées, une expérience mobile fluide et un suivi de commande intégré.'
       },
       requirements: [
-        { en: 'Support multiple product departments in a unified multilingual storefront', fr: 'Réunir plusieurs rayons produits dans une boutique multilingue cohérente' },
-        { en: 'Optimize mobile checkout speed for social-media and smartphone traffic', fr: 'Optimiser la rapidité de commande sur smartphone pour le trafic mobile' },
-        { en: 'Simplify routine product updates and order follow-up for store staff', fr: 'Simplifier la mise à jour quotidienne des articles et le suivi des commandes' }
+        { en: 'Deliver a seamless trilingual shopping experience (Arabic, French, English) with clean currency display in MAD', fr: 'Offrir une expérience d’achat trilingue fluide (Arabe, Français, Anglais) avec affichage clair en MAD' },
+        { en: 'Organize multi-department beauty, skincare, baby & kids, and wellness products into clear curated collections', fr: 'Organiser les gammes soins, beauté, bébé/enfants et bien-être en collections claires' },
+        { en: 'Include customer order tracking alongside fast mobile-first shopping and checkout', fr: 'Intégrer un suivi de commande client ainsi qu’un parcours d’achat rapide sur mobile' },
+        { en: 'Ensure reliable production hosting and easy back-office catalog updates', fr: 'Garantir un hébergement fiable en production et une gestion simple du catalogue' }
       ],
       functionalities: [
-        { en: 'Multi-department product catalog with multilingual interface', fr: 'Catalogue multi-rayons avec interface multilingue' },
-        { en: 'Responsive product detail views and streamlined cart workflow', fr: 'Fiches produits responsives et parcours panier optimisé' },
-        { en: 'Back-office product updates, order monitoring, and production hosting', fr: 'Back-office de gestion produits, suivi des commandes et mise en ligne' }
+        { en: 'Instant language selector supporting English, Français, and العربية', fr: 'Sélecteur de langue instantané prenant en charge Français, English et العربية' },
+        { en: 'Featured Pick hero spotlight and colorful “Shop by Category” product discovery cards', fr: 'Mise en avant produit vedette en accueil et cartes « Parcourir par catégorie »' },
+        { en: 'Dedicated catalog browsing (Skin Care, Hair Care, Face Care, Kids, Beauty Devices, Sun Care) in MAD', fr: 'Navigation catalogue structurée (Soins peau, Cheveux, Visage, Enfants, Beauté, Solaire) en MAD' },
+        { en: 'Customer order tracking page, shopping cart, and mobile-responsive drawer navigation', fr: 'Page de suivi de commande, panier d’achat et menu mobile responsive' }
       ],
       responsibilities: [
-        { en: 'Implemented the multilingual e-commerce storefront and responsive UI', fr: 'Développement de la boutique e-commerce multilingue et du design responsive' },
-        { en: 'Deployed the platform and provided post-launch client support', fr: 'Déploiement en production et accompagnement technique post-lancement' }
+        { en: 'Implemented the trilingual e-commerce storefront, category architecture, and responsive UI', fr: 'Développement de la boutique e-commerce trilingue, de l’architecture catégories et du design responsive' },
+        { en: 'Integrated order tracking workflows, MAD pricing presentation, and production deployment', fr: 'Intégration du suivi de commande, de la gestion catalogue en MAD et de la mise en production' }
       ],
       challenges: [
         {
-          challenge: { en: 'Keeping navigation simple across diverse retail categories', fr: 'Garder une navigation simple malgré des rayons produits variés' },
-          solution: { en: 'Organized clear top-level department filters and consistent card layouts across desktop and mobile.', fr: 'Mise en place de filtres par rayon clairs et de cartes homogènes sur ordinateur et mobile.' }
+          challenge: { en: 'Supporting English, French, and Arabic smoothly across navigation, categories, and product cards', fr: 'Assurer une navigation fluide en français, anglais et arabe sur les menus, catégories et fiches produits' },
+          solution: { en: 'Built a structured multilingual interface with an always-accessible language switcher and clean mobile layout adaptation.', fr: 'Interface multilingue structurée avec sélecteur de langue accessible en permanence et mise en page mobile adaptée.' }
+        },
+        {
+          challenge: { en: 'Helping shoppers navigate 10+ skincare and family product categories without friction', fr: 'Permettre aux visiteurs de parcourir plus de 10 catégories sans friction' },
+          solution: { en: 'Paired a Featured Pick hero card with high-contrast visual category tiles displaying live product counts.', fr: 'Association d’une carte produit vedette en accueil et de tuiles catégories visuelles affichant le nombre d’articles.' }
         }
       ],
-      technologies: ['E-commerce', 'Multilingual Web', 'Responsive UI', 'Hostinger'],
+      technologies: ['E-commerce', 'Multilingual (EN / FR / AR)', 'Responsive UI', 'Order Tracking', 'Production Hosting'],
       cover: () => 'assets/projects/la-famille-store.png',
       screenshots: () => [
-        { src: 'assets/projects/la-famille-store.png', caption: { en: 'La Famille Store Retail Platform Overview (Illustrative Concept Mockup)', fr: 'Aperçu de la boutique La Famille Store (Maquette illustrative)' }, kind: 'mockup' }
+        { src: 'assets/projects/la-famille-store.png', caption: { en: 'Homepage Hero & Featured Product Spotlight (MAD Pricing & Language Switcher)', fr: 'Page d’accueil & produit vedette (Tarifs MAD & sélecteur de langue)' }, kind: 'ui' },
+        { src: 'assets/projects/la-famille-store-catalog.png', caption: { en: 'Curated “Shop by Category” Collections with Product Counts', fr: 'Collections « Shop by Category » avec compteur d’articles' }, kind: 'ui' },
+        { src: 'assets/projects/la-famille-store-sections.png', caption: { en: 'Featured Products Grid & Storefront Browsing View', fr: 'Grille des produits mis en avant & navigation boutique' }, kind: 'ui' },
+        { src: 'assets/projects/la-famille-store-mobile.png', caption: { en: 'Responsive Mobile Storefront Interface (390px)', fr: 'Interface boutique mobile responsive (390px)' }, kind: 'mobile' }
       ]
     },
 
