@@ -383,43 +383,53 @@ window.PORTFOLIO_PROJECTS = {
       featured: false,
       title: 'Alami Jouets',
       categories: ['ecommerce', 'web'],
-      categoryLabel: { en: 'Multilingual E-commerce', fr: 'E-commerce Multilingue' },
+      categoryLabel: { en: 'Multilingual E-commerce (AR / FR / EN)', fr: 'E-commerce Multilingue (AR / FR / EN)' },
       role: { en: 'Freelance Full-Stack Developer', fr: 'Développeur Full-Stack Freelance' },
       duration: null,
       teamSize: null,
-      statusBadge: { en: 'Client E-commerce Project', fr: 'Projet E-commerce Client' },
+      statusBadge: { en: 'Retail & Wholesale E-commerce', fr: 'E-commerce Détail & Gros' },
       shortDesc: {
-        en: 'Multilingual online toy store designed for intuitive browsing by age and category, responsive mobile shopping, and straightforward order administration.',
-        fr: 'Boutique en ligne multilingue de jouets conçue pour une navigation intuitive par âge et catégorie, des achats fluides sur mobile et une gestion simple des commandes.'
+        en: 'Trilingual (Arabic RTL, French, English) Moroccan toy store offering retail and wholesale ordering, featured toy carousels, category filters, MAD pricing, and cash-on-delivery checkout.',
+        fr: 'Boutique marocaine de jouets trilingue (Arabe RTL, Français, Anglais) proposant vente au détail et espace grossistes, carrousel de sélection, filtres par catégorie, prix en MAD et paiement à la livraison.'
       },
       overview: {
-        en: 'Alami Jouets is a multilingual e-commerce storefront built to help parents and gift buyers browse toys by category and age group effortlessly, especially on smartphones, while enabling the store team to manage catalog items and incoming orders.',
-        fr: 'Alami Jouets est une boutique e-commerce multilingue permettant aux parents de parcourir les jouets par catégorie et tranche d’âge facilement, notamment sur mobile, tout en offrant à l’équipe une gestion simple du catalogue et des commandes.'
+        en: 'Alami Jouets is a vibrant trilingual (Arabic with full RTL layout, French, and English) online toy store built for nationwide delivery across Morocco. Designed for both parents and wholesale buyers, it combines a playful visual identity with featured toy highlights, category filtering (Girls, Boys, Unisex), quick add-to-cart actions, a dedicated wholesale space, and cash-on-delivery direct ordering hosted on Hostinger.',
+        fr: 'Alami Jouets est une boutique en ligne de jouets trilingue (Arabe avec mise en page RTL complète, Français et Anglais) conçue pour la livraison partout au Maroc. Pensée à la fois pour les familles et les professionnels, elle associe une identité ludique à un carrousel de jouets vedettes, des filtres par catégorie, un ajout rapide au panier, un espace vente en gros et une commande directe avec paiement à la livraison sur Hostinger.'
       },
       requirements: [
-        { en: 'Support multilingual navigation and product presentation for a broad customer base', fr: 'Proposer une navigation et des fiches produits multilingues accessibles à tous les clients' },
-        { en: 'Organize toys cleanly into browsable categories with mobile-friendly product cards', fr: 'Organiser les jouets par catégories claires avec des cartes produits adaptées au mobile' },
-        { en: 'Deploy reliably on shared hosting with straightforward catalog maintenance', fr: 'Déployer de manière fiable en production avec une administration simple du catalogue' }
+        { en: 'Support Arabic (RTL), French, and English seamlessly across menus, product cards, and cart controls', fr: 'Prendre en charge l’arabe (RTL), le français et l’anglais sur l’ensemble des menus, fiches et paniers' },
+        { en: 'Serve both retail customers and wholesale buyers through a dedicated Wholesale Space (فضاء الجملة)', fr: 'Répondre aux besoins des particuliers et des revendeurs via un espace dédié à la vente en gros' },
+        { en: 'Highlight nationwide Moroccan delivery and Cash on Delivery (COD) with fast mobile product discovery', fr: 'Mettre en avant la livraison partout au Maroc et le paiement à la livraison avec une découverte rapide sur mobile' },
+        { en: 'Deploy reliably on Hostinger with clean catalog management and stock availability badges', fr: 'Déployer sur Hostinger avec gestion du catalogue et indicateurs de disponibilité en stock' }
       ],
       functionalities: [
-        { en: 'Multilingual storefront interface and structured toy categories', fr: 'Interface boutique multilingue et catégories de jouets structurées' },
-        { en: 'Responsive catalog browsing, product sheets, and shopping cart', fr: 'Navigation catalogue responsive, fiches détaillées et panier' },
-        { en: 'Order management and hosting deployment support', fr: 'Suivi des commandes et accompagnement à la mise en ligne' }
+        { en: 'Trilingual interface with instant language switcher (العربية RTL, Français, English)', fr: 'Interface trilingue avec sélecteur de langue instantané (العربية RTL, Français, English)' },
+        { en: 'Featured toys slider, category filter pills (All, Girls toys, Boys toys, Both), and stock indicators', fr: 'Carrousel de sélections vedettes, filtres par catégorie et badges de disponibilité en stock' },
+        { en: 'One-click Quick Add (+) to shopping cart, product detail views, and MAD / درهم currency formatting', fr: 'Ajout rapide (+) au panier, fiches produits détaillées et affichage des tarifs en dirhams (MAD)' },
+        { en: 'Dedicated Wholesale ordering area (فضاء الجملة) alongside direct Cash-on-Delivery retail checkout', fr: 'Espace grossistes dédié (فضاء الجملة) en complément de la commande détail avec paiement à la livraison' }
       ],
       responsibilities: [
-        { en: 'Developed the multilingual storefront and responsive layout', fr: 'Développement de la boutique multilingue et de l’interface responsive' },
-        { en: 'Configured production deployment and ongoing client technical support', fr: 'Mise en production, configuration de l’hébergement et support client' }
+        { en: 'Built the trilingual RTL/LTR e-commerce storefront, shopping cart, and wholesale section', fr: 'Développement de la boutique e-commerce trilingue RTL/LTR, du panier et de l’espace vente en gros' },
+        { en: 'Designed responsive product grids, category filtering, and mobile navigation drawer', fr: 'Conception des grilles produits responsives, du filtrage par catégorie et du menu mobile' },
+        { en: 'Deployed and configured production hosting on Hostinger', fr: 'Déploiement et configuration de la mise en ligne sur Hostinger' }
       ],
       challenges: [
         {
-          challenge: { en: 'Presenting a large, colorful toy catalog clearly on small mobile screens', fr: 'Présenter un catalogue varié de jouets de façon lisible sur petit écran' },
-          solution: { en: 'Designed clean category filters and balanced product grids prioritizing image clarity and quick cart actions.', fr: 'Conception de filtres par catégorie et d’une grille épurée mettant en valeur les visuels et l’accès rapide au panier.' }
+          challenge: { en: 'Maintaining crisp visual alignment across both Arabic RTL and French/English LTR layouts', fr: 'Préserver un alignement visuel irréprochable en mode Arabe RTL comme en Français/Anglais LTR' },
+          solution: { en: 'Structured directional CSS rules and balanced card components so navigation, badges, prices, and carousels mirror cleanly on language switch.', fr: 'Règles CSS directionnelles et composants cartes équilibrés afin que navigation, badges, prix et carrousels s’adaptent proprement.' }
+        },
+        {
+          challenge: { en: 'Presenting a large, colorful toy catalog clearly on small mobile screens', fr: 'Présenter un catalogue varié de jouets de façon lisible sur smartphones' },
+          solution: { en: 'Used clean category chips, high-contrast stock/featured badges, and thumb-friendly Quick Add buttons.', fr: 'Filtres rapides, badges lisibles et boutons d’ajout au panier adaptés à la navigation tactile.' }
         }
       ],
-      technologies: ['E-commerce', 'Multilingual Web', 'Responsive UI', 'Production Deployment'],
+      technologies: ['E-commerce', 'Multilingual (AR RTL / FR / EN)', 'Responsive UI', 'Retail & Wholesale', 'Hostinger'],
       cover: () => 'assets/projects/alami-jouets.png',
       screenshots: () => [
-        { src: 'assets/projects/alami-jouets.png', caption: { en: 'Alami Jouets Multilingual Storefront Overview (Illustrative Concept Mockup)', fr: 'Aperçu de la boutique multilingue Alami Jouets (Maquette illustrative)' }, kind: 'mockup' }
+        { src: 'assets/projects/alami-jouets.png', caption: { en: 'Homepage Hero — Retail & Wholesale Toy Store (Arabic RTL · AR / FR / EN)', fr: 'Page d’accueil — Boutique Détail & Gros (Arabe RTL · AR / FR / EN)' }, kind: 'ui' },
+        { src: 'assets/projects/alami-jouets-catalog.png', caption: { en: 'Featured Toys Carousel & Quick Add-to-Cart Controls', fr: 'Carrousel « Sélections Vedettes » & ajout rapide au panier' }, kind: 'ui' },
+        { src: 'assets/projects/alami-jouets-sections.png', caption: { en: 'Toy Catalog Grid with Category Badges, Availability & MAD Pricing', fr: 'Grille catalogue avec catégories, disponibilité en stock et prix en dirhams' }, kind: 'ui' },
+        { src: 'assets/projects/alami-jouets-mobile.png', caption: { en: 'Responsive Mobile Storefront Interface (390px)', fr: 'Interface boutique mobile responsive (390px)' }, kind: 'mobile' }
       ]
     },
 
