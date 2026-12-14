@@ -77,10 +77,10 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 18v3h16v-3"/></svg>
           </a>
           <button id="language" type="button" aria-label="${tr('Passer en français', 'Switch to English')}">${tr('FR', 'EN')}</button>
-          <button id="theme" type="button" aria-label="${settings.theme === 'light' ? tr('Switch to dark mode', 'Mode sombre') : tr('Switch to light mode', 'Mode clair')}">
+          <button id="theme" type="button" aria-pressed="${settings.theme === 'light'}" aria-label="${settings.theme === 'light' ? tr('Switch to dark mode', 'Passer en mode sombre') : tr('Switch to light mode', 'Passer en mode clair')}">
             ${settings.theme === 'light'
-              ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
-              : '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>'}
+              ? `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span class="theme-label">${tr('Dark', 'Sombre')}</span>`
+              : `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg><span class="theme-label">${tr('Light', 'Clair')}</span>`}
           </button>
           <button id="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
         </div>

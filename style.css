@@ -127,12 +127,15 @@ h1,h2,h3,h4,p{margin:0}
 
 #language,#theme{
   min-width:38px;min-height:38px;border-radius:999px;
-  border:1px solid var(--line);
-  display:inline-grid;place-items:center;
-  font-size:11px;font-weight:700;letter-spacing:.08em;
-  color:var(--sub);
+  border:1px solid var(--line-strong);
+  background:color-mix(in srgb,var(--panel) 72%,transparent);
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--text);padding:0 12px;
 }
-#language:hover,#theme:hover{border-color:var(--purple-light);color:var(--text)}
+#language{padding:0 11px}
+#theme svg{width:15px;height:15px;color:var(--purple-light)}
+#language:hover,#theme:hover{border-color:var(--purple-light);color:var(--purple-light)}
 #menu{
   display:none;width:40px;height:40px;border-radius:10px;
   border:1px solid var(--line);align-content:center;justify-items:center;gap:6px;
@@ -237,6 +240,10 @@ h1{
   border:1px solid rgba(167,139,250,.32);
   background:radial-gradient(circle at 38% 35%, #2b1854 0%, #100926 55%, #070709 100%);
   box-shadow:0 0 70px rgba(139,92,246,.25), inset 0 0 40px rgba(196,181,253,.15);
+}
+:root.light .art-fallback{
+  background:radial-gradient(circle at 38% 35%, #ede9fe 0%, #ddd6fe 55%, #faf9fe 100%);
+  box-shadow:0 0 60px rgba(124,58,237,.18), inset 0 0 36px rgba(124,58,237,.12);
 }
 .art.low-power .art-fallback{display:block}
 .art.low-power #orbit-canvas{display:none}
@@ -765,8 +772,8 @@ dialog .close:hover{border-color:var(--purple-light);color:var(--purple-light)}
   .node{font-size:8.5px}
   .pillars{grid-template-columns:1fr}
   .block{padding:72px var(--pad)}
-  .nav-cv span{display:none}
-  .nav-cv{padding:8px 10px}
+  .nav-cv span,#theme .theme-label{display:none}
+  .nav-cv,#theme{padding:8px 10px}
   .base{bottom:18px}
   form#message{padding:20px}
 }
