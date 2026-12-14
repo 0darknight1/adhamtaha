@@ -473,51 +473,62 @@ window.PORTFOLIO_PROJECTS = {
     },
 
     // =========================================================================
-    // 09 — TRAITEUR AL AKHAWIN (Additional Project)
+    // 09 — TRAITEUR AL AKHAWIN ZIADI (Additional Project)
     // =========================================================================
     {
       slug: 'traiteur-al-akhawin',
       num: '09',
       featured: false,
-      title: 'Traiteur Al Akhawin',
+      title: 'Traiteur Al Akhawin Ziadi',
       categories: ['corporate', 'web'],
-      categoryLabel: { en: 'Corporate Website', fr: 'Site Vitrine' },
+      categoryLabel: { en: 'Corporate Website', fr: 'Site Vitrine Premium' },
       role: { en: 'Freelance Web Developer', fr: 'Développeur Web Freelance' },
       duration: null,
       teamSize: null,
       statusBadge: { en: 'Event Catering Showcase', fr: 'Site Vitrine Traiteur' },
       shortDesc: {
-        en: 'Event catering showcase website presenting Moroccan reception menus, wedding and corporate packages, and a direct booking inquiry pathway.',
-        fr: 'Site vitrine de traiteur présentant les menus de réception, les formules mariages et événements professionnels ainsi qu’un accès direct aux demandes de réservation.'
+        en: 'Luxury Moroccan event catering showcase website in Tangier featuring weddings, engagements, receptions, gourmet buffets, LocalBusiness SEO, and direct WhatsApp & quote booking.',
+        fr: 'Site vitrine haut de gamme pour un traiteur marocain à Tanger (mariages, fiançailles, réceptions, buffets de luxe) avec SEO LocalBusiness et demande de devis / WhatsApp direct.'
       },
       overview: {
-        en: 'Traiteur Al Akhawin is a refined showcase website created for a Moroccan catering service. It highlights reception specialties, event packages for weddings and corporate gatherings, and clear contact options so prospective clients can inquire directly from mobile or desktop.',
-        fr: 'Traiteur Al Akhawin est un site vitrine élégant conçu pour un service traiteur. Il met en valeur les prestations culinaires, les formules pour mariages et événements d’entreprise ainsi que des points de contact directs sur mobile et ordinateur.'
+        en: 'Traiteur Al Akhawin Ziadi is a refined hospitality showcase website built for a Tangier-based Moroccan catering house. Pairing editorial serif typography (Cormorant Garamond & Jost) with dark palace-inspired gold accents, it presents the team’s heritage, high-end catering services, client reviews, and an event quote inquiry form with instant WhatsApp and phone reservation shortcuts.',
+        fr: 'Traiteur Al Akhawin Ziadi est un site vitrine raffiné réalisé pour un traiteur marocain à Tanger. Associant une typographie éditoriale (Cormorant Garamond & Jost) à une identité sombre et dorée, il met en scène l’histoire de la maison, les prestations haut de gamme, les avis clients et un formulaire de demande de devis événementiel avec accès direct WhatsApp et réservation.'
       },
       requirements: [
-        { en: 'Convey hospitality quality and Moroccan culinary presentation visually', fr: 'Refléter la qualité de service et l’art culinaire marocain par une identité soignée' },
-        { en: 'Organize catering formulas clearly for weddings, private celebrations, and corporate events', fr: 'Structurer clairement les formules pour mariages, réceptions privées et événements corporate' },
-        { en: 'Make quote requests and direct phone/message contact effortless on smartphones', fr: 'Faciliter la demande de devis et la prise de contact directe sur mobile' }
+        { en: 'Reflect luxury Moroccan hospitality and gastronomy through a distinctive dark & gold editorial aesthetic', fr: 'Refléter l’art de recevoir à la marocaine grâce à une identité visuelle haut de gamme sombre et dorée' },
+        { en: 'Showcase weddings, engagements, private receptions, and luxury buffets clearly across desktop and mobile', fr: 'Présenter clairement les mariages, fiançailles, réceptions privées et buffets de luxe sur desktop et mobile' },
+        { en: 'Capture event quote inquiries (date, guest count, message) and provide one-tap WhatsApp & phone booking', fr: 'Recueillir les demandes de devis (date, nombre d’invités, message) avec réservation directe par téléphone ou WhatsApp' },
+        { en: 'Optimize local search visibility in Tangier with French & Arabic SEO keywords and Schema.org LocalBusiness data', fr: 'Optimiser le référencement local à Tanger avec mots-clés FR/AR et données structurées Schema.org LocalBusiness' }
       ],
       functionalities: [
-        { en: 'Structured presentation of catering services, menus, and event packages', fr: 'Présentation structurée des prestations, menus et formules événementielles' },
-        { en: 'Mobile-responsive layout with fast loading pages', fr: 'Mise en page responsive avec chargement rapide' },
-        { en: 'Direct event inquiry and contact section', fr: 'Section de contact et de demande de devis événementiel' }
+        { en: 'Brand preloader, floating glass sticky header with active section indicator, and smooth section scrolling', fr: 'Préchargeur de marque, barre de navigation flottante sticky avec section active et défilement fluide' },
+        { en: 'Structured sections: Hero, About (Notre Histoire), Services showcase, Testimonials (Avis), and Event Contact form', fr: 'Sections structurées : Accueil, Notre Histoire, Prestations Haut de Gamme, Avis clients et Formulaire de devis' },
+        { en: 'Floating WhatsApp quick-contact action, direct reservation button, and responsive mobile drawer navigation', fr: 'Bouton WhatsApp flottant, bouton Réserver direct et menu mobile responsive' },
+        { en: 'Schema.org LocalBusiness JSON-LD, Open Graph metadata, and bilingual French/Arabic regional SEO targeting', fr: 'Données structurées LocalBusiness JSON-LD, balises Open Graph et SEO local Tanger en français et arabe' }
       ],
       responsibilities: [
-        { en: 'Designed and developed the responsive showcase website', fr: 'Conception et développement complet du site vitrine responsive' },
-        { en: 'Deployed the live site and configured domain/hosting', fr: 'Mise en ligne et configuration de l’hébergement' }
+        { en: 'Designed and developed the full responsive showcase website in HTML5, CSS3, and vanilla JavaScript', fr: 'Conception et développement complet du site vitrine responsive en HTML5, CSS3 et JavaScript' },
+        { en: 'Implemented smooth animations, mobile navigation drawer, active scroll tracking, and event inquiry UI', fr: 'Implémentation des animations fluides, menu mobile, suivi de section active et formulaire de devis' },
+        { en: 'Configured local SEO structured data (LocalBusiness schema) and Open Graph social sharing metadata', fr: 'Configuration du SEO local (schéma LocalBusiness) et des métadonnées Open Graph' }
       ],
       challenges: [
         {
-          challenge: { en: 'Presenting rich event service details while keeping mobile navigation concise', fr: 'Présenter des prestations variées tout en gardant une navigation mobile concise' },
-          solution: { en: 'Structured content into focused visual sections leading directly to the booking inquiry area.', fr: 'Découpage en sections visuelles claires guidant naturellement vers la prise de contact.' }
+          challenge: { en: 'Balancing rich palace photography and visual elegance with smooth performance on mobile devices', fr: 'Concilier visuels événementiels riches et fluidité sur smartphones' },
+          solution: { en: 'Built lightweight vanilla CSS/JS interactions without heavy frameworks and structured a clean mobile header and responsive card grid.', fr: 'Interactions légères en CSS/JS natif sans framework lourd avec en-tête mobile dédié et grille responsive.' }
+        },
+        {
+          challenge: { en: 'Making event booking frictionless for Tangier clients browsing on mobile', fr: 'Rendre la prise de contact immédiate pour les clients naviguant sur mobile à Tanger' },
+          solution: { en: 'Combined an itemized event quote form (event date & guest count) with persistent floating WhatsApp and direct call reservation actions.', fr: 'Combinaison d’un formulaire devis dédié (date et nombre d’invités) avec un accès permanent WhatsApp et appel direct.' }
         }
       ],
-      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'Hostinger'],
-      cover: () => 'assets/projects/traiteur-al-akhawin.png',
+      technologies: ['HTML5', 'CSS3', 'JavaScript', 'Local SEO (Schema.org)', 'Responsive UI', 'WhatsApp Integration'],
+      cover: () => 'assets/projects/traiteur-al-akhawin.jpg',
       screenshots: () => [
-        { src: 'assets/projects/traiteur-al-akhawin.png', caption: { en: 'Traiteur Al Akhawin Event Catering Showcase (Illustrative Concept Mockup)', fr: 'Aperçu du site vitrine Traiteur Al Akhawin (Maquette illustrative)' }, kind: 'mockup' }
+        { src: 'assets/projects/traiteur-al-akhawin.jpg', caption: { en: 'Hero Section — “L’Art de Recevoir à la Marocaine” & Floating Pill Navigation', fr: 'Section Accueil — « L’Art de Recevoir à la Marocaine » & navigation flottante' }, kind: 'ui' },
+        { src: 'assets/projects/traiteur-al-akhawin-about.png', caption: { en: 'Brand Story — “Notre Histoire · Une Tradition Marocaine”', fr: 'Section À propos — « Notre Histoire · Une Tradition Marocaine »' }, kind: 'ui' },
+        { src: 'assets/projects/traiteur-al-akhawin-services.png', caption: { en: 'Services Showcase — Weddings, Private Receptions & Luxury Buffets', fr: 'Prestations Haut de Gamme — Mariages, Réceptions & Buffets' }, kind: 'ui' },
+        { src: 'assets/projects/traiteur-al-akhawin-contact.png', caption: { en: 'Event Quote & Contact Section (Event Date, Guest Count & WhatsApp CTA)', fr: 'Section Contact & Demande de devis (Date, invités & accès WhatsApp)' }, kind: 'ui' },
+        { src: 'assets/projects/traiteur-al-akhawin-mobile.png', caption: { en: 'Responsive Mobile Interface (390px)', fr: 'Interface mobile responsive (390px)' }, kind: 'mobile' }
       ]
     },
 
