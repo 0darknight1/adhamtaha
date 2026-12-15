@@ -663,11 +663,11 @@ window.addEventListener('scroll', onScroll, { passive: true });
 one('#copy-email').addEventListener('click', async () => {
   const lbl = one('#copy-email-lbl');
   try {
-    await navigator.clipboard.writeText('adhamth15@gmail.com');
+    await navigator.clipboard.writeText('adhamtaha@adhamtaha.com');
     lbl.textContent = tr('Copied!', 'Copié !');
     setTimeout(() => { lbl.textContent = tr('Copy email', 'Copier l’e-mail'); }, 2200);
   } catch {
-    window.location.href = 'mailto:adhamth15@gmail.com';
+    window.location.href = 'mailto:adhamtaha@adhamtaha.com';
   }
 });
 
@@ -754,8 +754,8 @@ form.addEventListener('submit', async e => {
     form.reset();
   } catch {
     status.textContent = tr(
-      'Delivery could not be confirmed. You can email me directly at adhamth15@gmail.com.',
-      'Envoi non confirmé. Vous pouvez m’écrire directement à adhamth15@gmail.com.'
+      'Delivery could not be confirmed. You can email me directly at adhamtaha@adhamtaha.com.',
+      'Envoi non confirmé. Vous pouvez m’écrire directement à adhamtaha@adhamtaha.com.'
     );
     status.className = 'err';
   } finally {
